@@ -1,0 +1,36 @@
+---
+import '@fontsource/poppins/400.css';
+import '@fontsource/poppins/500.css';
+import '@fontsource/poppins/700.css';
+import '../styles/global.css';
+
+interface Props { lang: 'nl' | 'en'; title: string; description: string; }
+const { lang, title, description } = Astro.props;
+const site = Astro.site ?? new URL('https://climateclassic.nl');
+const og = new URL('/img/og.jpg', site).toString();
+const canonical = new URL(lang === 'nl' ? '/' : '/en/', site).toString();
+---
+<!doctype html>
+<html lang={lang}>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{title}</title>
+    <meta name="description" content={description} />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="canonical" href={canonical} />
+    <link rel="alternate" hreflang="nl" href={new URL('/', site).toString()} />
+    <link rel="alternate" hreflang="en" href={new URL('/en/', site).toString()} />
+    <link rel="alternate" hreflang="x-default" href={new URL('/', site).toString()} />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content={title} />
+    <meta property="og:description" content={description} />
+    <meta property="og:image" content={og} />
+    <meta property="og:locale" content={lang === 'nl' ? 'nl_NL' : 'en_US'} />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="generator" content={Astro.generator} />
+  </head>
+  <body>
+    <slot />
+  </body>
+</html>
