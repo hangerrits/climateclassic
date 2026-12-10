@@ -11,5 +11,8 @@
   "dependencies": {
     "@fontsource/poppins": "^5.1.0",
     "astro": "^5.0.0"
+  },
+  "engines": {
+    "node": ">=18.20.8"
   }
 }
