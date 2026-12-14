@@ -1,0 +1,18 @@
+---
+// Layout for the Dutch text pages in src/pages/**/*.md
+import Site from './Site.astro';
+
+const { frontmatter } = Astro.props;
+const title = `${frontmatter.title} | Climate Classic 18 juni 2027`;
+---
+<Site lang="nl" title={title} description={frontmatter.description}>
+  <section class="stripes-section page-head">
+    <div class="wrap">
+      {frontmatter.kicker && <p class="kicker">{frontmatter.kicker}</p>}
+      <h1>{frontmatter.heading ?? frontmatter.title}</h1>
+    </div>
+  </section>
+  <article class="wrap prose">
+    <slot />
+  </article>
+</Site>

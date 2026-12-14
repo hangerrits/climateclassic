@@ -3,16 +3,31 @@ export const EVENT = {
   dateISO: '2027-06-18',
 };
 
-// Links. Pages that are not built yet (marked TODO) will 404 until they exist.
 export const LINKS = {
-  register: '/inschrijven', // TODO: registration page / form
-  registerCompany: '/bedrijventeams', // TODO: page not built yet
-  donate: '#goede-doel', // TODO: donation page of the 2027 charity
-  podcast: '/de-klimaatfietsers', // TODO: page not built yet
-  pledge: '/klimaatbelofte', // TODO: page not built yet
-  faq: '/veelgestelde-vragen', // TODO
-  rules: '/reglement', // TODO
-  privacy: '/privacy', // TODO
+  register: '/inschrijven/',
+  registerCompany: '/bedrijventeams/',
+  // TODO: Supporta-donatiepagina 2027 (nog niet bekend); verwijst nu naar de doelpagina
+  donate: '/doel/',
+  donateNow: '/doel/',
+  // TODO: checken. Overgenomen van de huidige site; dit is een bewerk-link van het Google-formulier
+  notifyForm: 'https://docs.google.com/forms/d/1sESKf6GxBM_o2MqGkWHx8B6SlkhnmBjlfsifIEAirPw/edit?ts=6a330447',
+  routes: '/routes/',
+  peloton: '/routes/pelotonstocht/',
+  inspiration: '/routes/inspiratieroute/',
+  programme: '/programma/',
+  travel: '/locaties-vervoer/',
+  clothing: '/kleding/',
+  podcast: '/de-klimaatfietsers/',
+  pledge: '/klimaatbelofte/',
+  goal: '/doel/',
+  toolkit: '/toolkit/',
+  mediakit: '/mediakit/',
+  info: '/deelnemersinformatie/',
+  partners: '/partners/',
+  contact: '/contact/',
+  faq: '/veelgestelde-vragen/',
+  rules: '/reglement/',
+  privacy: '/privacy/',
   stripesInfo: 'https://www.reading.ac.uk/planet/climate-resources/climate-stripes',
   webshop: 'https://cycling4climate.nl/shop/',
   partner: 'https://cycling4climate.nl/partner-worden/',
