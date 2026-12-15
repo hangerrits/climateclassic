@@ -1,0 +1,106 @@
+---
+// Shared header and footer for the homepage and all sub-pages.
+import Base from './Base.astro';
+import { nl } from '../i18n/nl';
+import { en } from '../i18n/en';
+import { LINKS, NEWSLETTER_ACTION } from '../config';
+
+interface Props { lang: 'nl' | 'en'; title: string; description: string; hasEn?: boolean; }
+const { lang, title, description, hasEn = false } = Astro.props;
+const t = lang === 'nl' ? nl : en;
+const home = lang === 'nl' ? '/' : '/en/';
+---
+<Base lang={lang} title={title} description={description} hasEn={hasEn}>
+  <a class="skip" href="#content">{t.ui.skip}</a>
+
+  <header class="site-header">
+    <div class="wrap bar">
+      <a class="brand" href={home} aria-label={t.ui.home}>
+        <img src="/img/logo-primair.svg" alt="" width="52" height="52" />
+        <span>Cycling 4<br />Climate</span>
+      </a>
+      <nav class="nav-desktop" aria-label={t.ui.mainNav}>
+        {t.nav.map((n) => (
+          <div class="item">
+            <a href={n.href}>{n.label}</a>
+            {n.children.length > 0 && (
+              <ul class="sub">
+                {n.children.map((c) => <li><a href={c.href}>{c.label}</a></li>)}
+              </ul>
+            )}
+          </div>
+        ))}
+      </nav>
+      <div class="tools">
+        <div class="lang" role="group" aria-label="Taal / Language">
+          <a href="/" hreflang="nl" lang="nl" aria-current={lang === 'nl' ? 'true' : undefined}>NL</a>
+          <span aria-hidden="true">/</span>
+          <a href="/en/" hreflang="en" lang="en" aria-current={lang === 'en' ? 'true' : undefined}>EN</a>
+        </div>
+        <a class="pill pill-red" href={LINKS.register}>{t.register}</a>
+        <details class="mnav">
+          <summary>{t.ui.menu}</summary>
+          <ul>
+            {t.nav.map((n) => (
+              <li>
+                <a href={n.href}>{n.label}</a>
+                {n.children.length > 0 && (
+                  <ul>
+                    {n.children.map((c) => <li><a href={c.href}>{c.label}</a></li>)}
+                  </ul>
+                )}
+              </li>
+            ))}
+            <li><a href={LINKS.register}><strong>{t.register}</strong></a></li>
+          </ul>
+        </details>
+      </div>
+    </div>
+    <div class="cs band-8" aria-hidden="true"></div>
+  </header>
+
+  <main id="content">
+    <slot />
+  </main>
+
+  <div class="cs band-40" aria-hidden="true"></div>
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="foot-grid">
+        <div class="col">
+          <img src="/img/logo-secundair.svg" alt="Cycling 4 Climate" width="96" height="96" />
+          <strong style="font-size:18px">Cycling 4 Climate</strong>
+          <p>{t.footer.mission}</p>
+        </div>
+        <div class="col">
+          <h3>{t.footer.linksTitle}</h3>
+          {t.footer.links.map((l) => <a href={l.href}>{l.label}</a>)}
+        </div>
+        <div class="col" style="gap:6px">
+          <h3>{t.footer.contactTitle}</h3>
+          <p>Stichting Cycling 4 Climate<br />Monnikeraklaan 24<br />3544 TH Utrecht</p>
+          <p style="margin-top:8px">Bank: NL62 TRIO 0379 6815 60<br />t.n.v. Stichting Cycling 4 Climate<br />KVK: 74148966<br />RSIN: 859789147</p>
+        </div>
+        <form class="col" id="nieuwsbrief" action={NEWSLETTER_ACTION} method="post">
+          <h3>{t.footer.newsletter.title}</h3>
+          <p>{t.footer.newsletter.text}</p>
+          <label for="nl-name">{t.footer.newsletter.name}</label>
+          <input id="nl-name" name="name" type="text" autocomplete="given-name" />
+          <label for="nl-email">{t.footer.newsletter.email}</label>
+          <input id="nl-email" name="email" type="email" autocomplete="email" required />
+          <button class="pill pill-red" type="submit">{t.footer.newsletter.send}</button>
+        </form>
+      </div>
+      <div class="foot-bottom">
+        <span>{t.footer.copyright}</span>
+        <span>
+          <a href={LINKS.facebook} rel="noopener">Facebook</a> ·
+          <a href={LINKS.instagram} rel="noopener">Instagram</a> ·
+          <a href={LINKS.linkedin} rel="noopener">LinkedIn</a> ·
+          <a href={LINKS.youtube} rel="noopener">YouTube</a>
+        </span>
+        <a href={LINKS.privacy}>{t.footer.privacy}</a>
+      </div>
+    </div>
+  </footer>
+</Base>

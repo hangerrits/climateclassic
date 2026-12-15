@@ -1,159 +1,121 @@
 ---
-import Base from '../layouts/Base.astro';
+import Site from '../layouts/Site.astro';
 import { nl } from '../i18n/nl';
 import { en } from '../i18n/en';
-import { LINKS, NEWSLETTER_ACTION } from '../config';
+import { LINKS } from '../config';
 
 interface Props { lang: 'nl' | 'en'; }
 const { lang } = Astro.props;
 const t = lang === 'nl' ? nl : en;
-const home = lang === 'nl' ? '/' : '/en/';
 ---
-<Base lang={lang} title={t.meta.title} description={t.meta.description}>
-  <a class="skip" href="#content">{t.ui.skip}</a>
-
-  <header class="site-header">
-    <div class="wrap bar">
-      <a class="brand" href={home} aria-label={t.ui.home}>
-        <img src="/img/logo-primair.svg" alt="" width="52" height="52" />
-        <span>Cycling 4<br />Climate</span>
-      </a>
-      <nav class="nav-desktop" aria-label="Hoofdmenu">
-        {t.nav.map((n) => <a href={n.href}>{n.label}</a>)}
-      </nav>
-      <div class="tools">
-        <div class="lang" role="group" aria-label="Taal / Language">
-          <a href="/" hreflang="nl" lang="nl" aria-current={lang === 'nl' ? 'true' : undefined}>NL</a>
-          <span aria-hidden="true">/</span>
-          <a href="/en/" hreflang="en" lang="en" aria-current={lang === 'en' ? 'true' : undefined}>EN</a>
-        </div>
+<Site lang={lang} title={t.meta.title} description={t.meta.description} hasEn>
+  <section class="hero">
+    <img src="/img/hero.jpg" alt={t.heroAlt} width="2000" height="1333" fetchpriority="high" />
+    <div class="wrap">
+      <h1>Climate Classic</h1>
+      <p class="date"><time datetime="2027-06-18">{t.heroDate}</time></p>
+      <p class="text">{t.heroText}</p>
+      <div class="btn-row">
         <a class="pill pill-red" href={LINKS.register}>{t.register}</a>
-        <details class="mnav">
-          <summary>{t.ui.menu}</summary>
-          <ul>
-            {t.nav.map((n) => <li><a href={n.href}>{n.label}</a></li>)}
-            <li><a href={LINKS.register}><strong>{t.register}</strong></a></li>
-          </ul>
-        </details>
+        <a class="pill pill-white" href={LINKS.donateNow}>{t.donateNow}</a>
+        <a class="pill pill-line-light" href={LINKS.donate}>{t.donate}</a>
+      </div>
+      <p class="opens">{t.opens.before} <a href={LINKS.notifyForm} rel="noopener">{t.opens.link}</a> {t.opens.after}</p>
+    </div>
+  </section>
+  <div class="cs band-96" aria-hidden="true"></div>
+
+  <section class="stripes-section section" id="goede-doel">
+    <div class="wrap stack">
+      <h2 class="big">{t.together.title}</h2>
+      <p class="lead" style="max-width:720px;font-size:20px">{t.together.text}</p>
+      <small>{t.together.source}</small>
+    </div>
+  </section>
+
+  <section class="section" id="informatie">
+    <div class="wrap stack" style="align-items:stretch;gap:48px">
+      <h2>{t.how.title}</h2>
+      <div class="cards" style="grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr))">
+        {t.how.steps.map((s) => (
+          <article class="card">
+            <img src={s.icon} alt="" width="56" height="54" loading="lazy" />
+            <h3>{s.title}</h3>
+            <p>{s.text}</p>
+          </article>
+        ))}
       </div>
     </div>
-    <div class="cs band-8" aria-hidden="true"></div>
-  </header>
+  </section>
 
-  <main id="content">
-    <section class="hero">
-      <img src="/img/hero.jpg" alt={t.heroAlt} width="2000" height="1333" fetchpriority="high" />
-      <div class="wrap">
-        <h1>Climate Classic</h1>
-        <p class="date"><time datetime="2027-06-18">{t.heroDate}</time></p>
-        <p class="text">{t.heroText}</p>
-        <div class="btn-row">
-          <a class="pill pill-red" href={LINKS.register}>{t.register}</a>
-          <a class="pill pill-line-light" href={LINKS.donate}>{t.donate}</a>
-        </div>
+  <section class="section bg-soft" id="routes">
+    <div class="wrap stack" style="align-items:stretch;gap:40px">
+      <div style="max-width:760px">
+        <h2>{t.dist.title}</h2>
+        <p class="lead" style="margin-top:16px">{t.dist.text}</p>
       </div>
-    </section>
-    <div class="cs band-96" aria-hidden="true"></div>
-
-    <section class="stripes-section section" id="goede-doel">
-      <div class="wrap stack">
-        <span class="kicker" style="color:#fff;letter-spacing:3px">{t.goal.kicker}</span>
-        <h2 class="big">{t.goal.title}</h2>
-        <p class="lead" style="max-width:640px;font-size:20px">{t.goal.text}</p>
+      <div class="cards" style="grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));align-items:start">
+        {t.dist.groups.map((g) => (
+          <article class="start-card">
+            <div class="cs band-8" aria-hidden="true" style="height:10px"></div>
+            <div class="info">
+              <h3 class="start">{g.start}</h3>
+              <ul>
+                {g.routes.map((r) => (
+                  <li>
+                    <a href={r.href}>
+                      <span class="km">{r.km} <span>KM</span></span>
+                      <span class="name">{r.name}{r.tag && <em class="tag">{r.tag}</em>}</span>
+                    </a>
+                  </li>
+                ))}
+              </ul>
+            </div>
+          </article>
+        ))}
       </div>
-    </section>
-
-    <section class="section" id="routes">
-      <div class="wrap split">
-        <div class="stack" style="align-items:flex-start">
-          <span class="kicker">{t.route.kicker}</span>
-          <h2>{t.route.title}</h2>
-          <p class="lead">{t.route.text}</p>
-          <small>{t.route.source}</small>
-          <a class="pill pill-red" href={LINKS.register}>{t.register}</a>
-        </div>
-        <img class="rounded" style="max-width:560px;justify-self:center" src="/img/map-nl.jpg" alt={t.route.mapAlt} width="900" height="900" loading="lazy" />
+      <div class="btn-row">
+        <a class="pill pill-red" href={LINKS.register}>{t.dist.regSelf}</a>
+        <a class="pill pill-line" href={LINKS.registerCompany}>{t.dist.regCompany}</a>
       </div>
-    </section>
+    </div>
+  </section>
 
-    <section class="section bg-soft">
-      <div class="wrap split">
-        <img class="rounded" style="max-width:420px;justify-self:center" src="/img/podcast.jpg" alt={t.pod.alt} width="700" height="700" loading="lazy" />
-        <div class="stack" style="align-items:flex-start">
-          <h2>{t.pod.title}</h2>
-          <p class="lead">{t.pod.text}</p>
-          <p>{t.pod.spotify}</p>
-          <a class="pill pill-dark" href={LINKS.podcast}>{t.pod.cta}</a>
-        </div>
+  <section class="section" id="klimaatbelofte">
+    <div class="wrap stack" style="align-items:stretch;gap:40px">
+      <div style="max-width:820px">
+        <h2>{t.pledge.title}</h2>
+        <p class="lead" style="margin-top:16px">{t.pledge.text} <a class="textlink" href={LINKS.pledge}>{t.pledge.more}</a></p>
       </div>
-    </section>
-    <div class="cs band-28" aria-hidden="true"></div>
-
-    <section class="section" id="informatie">
-      <div class="wrap stack" style="align-items:stretch;gap:48px">
-        <div class="stack" style="align-items:flex-start;gap:12px">
-          <span class="kicker">{t.how.kicker}</span>
-          <h2>{t.how.title}</h2>
-        </div>
-        <div class="cards" style="grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr))">
-          {t.how.steps.map((s) => (
-            <article class="card">
-              <img src={s.icon} alt="" width="56" height="54" loading="lazy" />
-              <h3>{s.title}</h3>
-              <p>{s.text}</p>
-            </article>
-          ))}
-        </div>
+      <p class="kicker">{t.pledge.examples}</p>
+      <div class="cards" style="grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr))">
+        {t.pledge.items.map((p) => (
+          <article class="pledge">
+            <div class="cs band-8" aria-hidden="true" style="height:12px"></div>
+            <div class="body"><p>{p.text}</p><strong>{p.who}</strong></div>
+          </article>
+        ))}
       </div>
-    </section>
+    </div>
+  </section>
 
-    <section class="section bg-soft">
-      <div class="wrap stack" style="align-items:stretch;gap:40px">
-        <div style="max-width:760px">
-          <h2>{t.dist.title}</h2>
-          <p class="lead" style="margin-top:16px">{t.dist.text}</p>
-        </div>
-        <div class="cards" style="grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr))">
-          {t.dist.routes.map((r) => (
-            <article class="route-card">
-              <img src={r.img} alt={`${r.km} km: ${r.name}`} width="720" height="720" loading="lazy" />
-              <div class="cs band-8" aria-hidden="true" style="height:10px"></div>
-              <div class="info">
-                <span class="start">{r.start}</span>
-                <span class="km">{r.km} <span>KM</span></span>
-                <span class="name">{r.name}</span>
-                <span class="tag">{r.tag}</span>
-              </div>
-            </article>
-          ))}
-        </div>
-        <div class="btn-row">
-          <a class="pill pill-red" href={LINKS.register}>{t.dist.regSelf}</a>
-          <a class="pill pill-line" href={LINKS.registerCompany}>{t.dist.regCompany}</a>
-        </div>
+  <section class="section bg-soft">
+    <div class="wrap split">
+      <img class="rounded" style="max-width:420px;justify-self:center" src="/img/podcast.jpg" alt={t.pod.alt} width="700" height="700" loading="lazy" />
+      <div class="stack" style="align-items:flex-start">
+        <h2>{t.pod.title}</h2>
+        <p class="lead">{t.pod.text}</p>
+        <p>{t.pod.spotify}</p>
+        <a class="pill pill-dark" href={LINKS.podcast}>{t.pod.cta}</a>
       </div>
-    </section>
+    </div>
+  </section>
+  <div class="cs band-28" aria-hidden="true"></div>
 
-    <section class="section" id="klimaatbelofte">
-      <div class="wrap stack" style="align-items:stretch;gap:40px">
-        <div style="max-width:820px">
-          <h2>{t.pledge.title}</h2>
-          <p class="lead" style="margin-top:16px">{t.pledge.text}</p>
-        </div>
-        <div class="cards" style="grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr))">
-          {t.pledge.items.map((p) => (
-            <article class="pledge">
-              <div class="cs band-8" aria-hidden="true" style="height:12px"></div>
-              <div class="body"><p>{p.text}</p><strong>{p.who}</strong></div>
-            </article>
-          ))}
-        </div>
-        <div><a class="pill pill-line" href={LINKS.pledge}>{t.pledge.stories}</a></div>
-      </div>
-    </section>
-
-    <section class="section quotes">
-      <div class="wrap grid">
+  <section class="section quotes">
+    <div class="wrap stack" style="align-items:stretch;gap:40px">
+      <h2>{t.storiesTitle}</h2>
+      <div class="grid">
         {t.quotes.map((q) => (
           <figure>
             <blockquote>“{q.text}”</blockquote>
@@ -161,69 +123,30 @@ const home = lang === 'nl' ? '/' : '/en/';
           </figure>
         ))}
       </div>
-    </section>
-
-    <section class="stripes-section section" style="padding-block:120px">
-      <div class="wrap stack" style="max-width:720px">
-        <h2 class="big">{t.cta.title}</h2>
-        <p class="lead" style="font-size:20px">{t.cta.text}</p>
-        <a class="pill pill-red" href={LINKS.register}>{t.register}</a>
-      </div>
-    </section>
-
-    <section class="section" style="padding-block:80px" id="partners">
-      <div class="wrap stack" style="align-items:flex-start;gap:32px">
-        <span class="kicker">{t.partners.title}</span>
-        <p class="partners-note">{t.partners.note}</p>
-      </div>
-    </section>
-
-    <section class="stripes-section section" style="padding-block:96px">
-      <div class="wrap stack">
-        <p class="big">Ride today,<br />change tomorrow.</p>
-        <p style="max-width:560px;line-height:1.6">{t.stripes.text} <a href={LINKS.stripesInfo} style="text-decoration:underline" rel="noopener">{t.stripes.link}</a></p>
-      </div>
-    </section>
-  </main>
-
-  <div class="cs band-40" aria-hidden="true"></div>
-  <footer class="site-footer" id="contact">
-    <div class="wrap">
-      <div class="foot-grid">
-        <div class="col">
-          <img src="/img/logo-secundair.svg" alt="Cycling 4 Climate" width="96" height="96" />
-          <strong style="font-size:18px">Cycling 4 Climate</strong>
-          <p>{t.footer.mission}</p>
-        </div>
-        <div class="col">
-          <h3>{t.footer.linksTitle}</h3>
-          {t.footer.links.map((l) => <a href={l.href}>{l.label}</a>)}
-        </div>
-        <div class="col" style="gap:6px">
-          <h3>{t.footer.contactTitle}</h3>
-          <p>Stichting Cycling 4 Climate<br />Monikkeraklaan 24<br />3544 TH Utrecht</p>
-          <p style="margin-top:8px">Bank: NL62 TRIO 0379 6815 60<br />t.n.v. Stichting Cycling 4 Climate<br />KVK: 74148966<br />RSIN: 859789147</p>
-        </div>
-        <form class="col" action={NEWSLETTER_ACTION} method="post">
-          <h3>{t.footer.newsletter.title}</h3>
-          <p>{t.footer.newsletter.text}</p>
-          <label for="nl-name">{t.footer.newsletter.name}</label>
-          <input id="nl-name" name="name" type="text" autocomplete="given-name" />
-          <label for="nl-email">{t.footer.newsletter.email}</label>
-          <input id="nl-email" name="email" type="email" autocomplete="email" required />
-          <button class="pill pill-red" type="submit">{t.footer.newsletter.send}</button>
-        </form>
-      </div>
-      <div class="foot-bottom">
-        <span>{t.footer.copyright}</span>
-        <span>
-          <a href={LINKS.facebook} rel="noopener">Facebook</a> ·
-          <a href={LINKS.instagram} rel="noopener">Instagram</a> ·
-          <a href={LINKS.linkedin} rel="noopener">LinkedIn</a> ·
-          <a href={LINKS.youtube} rel="noopener">YouTube</a>
-        </span>
-        <a href={LINKS.privacy}>{t.footer.privacy}</a>
-      </div>
     </div>
-  </footer>
-</Base>
+  </section>
+
+  <section class="section" style="padding-block:80px">
+    <div class="wrap stack" style="align-items:flex-start;gap:24px">
+      <h2>{t.impression.title}</h2>
+      <p class="partners-note">{t.impression.note}</p>
+    </div>
+  </section>
+
+  <section class="section bg-soft" style="padding-block:80px" id="partners">
+    <div class="wrap stack" style="align-items:flex-start;gap:24px">
+      <span class="kicker">{t.partners.title}</span>
+      <p class="partners-note">{t.partners.note}</p>
+      <a class="textlink" href={LINKS.partners}>{t.partners.more}</a>
+    </div>
+  </section>
+
+  <section class="stripes-section section" style="padding-block:120px">
+    <div class="wrap stack" style="max-width:720px">
+      <h2 class="big">{t.cta.title}</h2>
+      <p class="lead" style="font-size:20px">{t.cta.text}</p>
+      <a class="pill pill-red" href={LINKS.register}>{t.register}</a>
+      <p style="max-width:560px;line-height:1.6;font-size:14px;margin-top:24px">{t.stripes.text} <a href={LINKS.stripesInfo} style="text-decoration:underline" rel="noopener">{t.stripes.link}</a></p>
+    </div>
+  </section>
+</Site>
