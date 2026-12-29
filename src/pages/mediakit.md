@@ -12,7 +12,13 @@ Wil je mensen in jouw omgeving overhalen mee te fietsen met de Climate Classic o
 
 Print onderstaande poster (op gerecycled papier) en hang deze op in je bedrijfskantine, lift, portiek of favoriete koffietentje! Klik op de downloadknop voor meer varianten en ook hogeresolutie-pdf's (voor print).
 
-<div class="buttons"><a class="todo" href="https://drive.google.com/drive/folders/1U9QEUKocct4ys7KtNQAbIVcnEyE1jc44?usp=sharing" rel="noopener">Download posters [posters 2027]</a></div>
+<a class="poster" href="/img/climate-classic-poster-2027.png" target="_blank" rel="noopener">
+
+![Poster van de Climate Classic 2027: kaart van Nederland met de routes van 40, 100, 125 en 250 km](../assets/routekaart-2027.png)
+
+</a>
+
+<div class="buttons"><a href="/img/climate-classic-poster-2027.png" target="_blank" rel="noopener">Download poster 2027</a><a class="todo" href="https://drive.google.com/drive/folders/1U9QEUKocct4ys7KtNQAbIVcnEyE1jc44?usp=sharing" target="_blank" rel="noopener">Download posters [posters 2027]</a></div>
 
 ## Tekst voor in je nieuwsbrief
 
@@ -22,15 +28,15 @@ Print onderstaande poster (op gerecycled papier) en hang deze op in je bedrijfsk
 >
 > Kies uit 40, 100, 125 of 250 km en start in Groningen, Breda of De Bilt. Nieuw dit jaar: de pelotonstocht van 100 km. Samen fietsen we voor meer klimaatactie en halen we geld op voor Trees for All!
 >
-> Doe je mee? [Schrijf je nu in](https://climateclassic.nl/) voor de Climate Classic! Niet meedoen, wel doneren? &lt;donatie-url&gt;
+> Doe je mee? <a href="https://climateclassic.nl/" target="_blank" rel="noopener">Schrijf je nu in</a> voor de Climate Classic! Niet meedoen, wel doneren? &lt;donatie-url&gt;
 
 ### Versie 2: Wij doen mee
 
-> [ORGANISATIE] doet mee aan de Climate Classic! Op vrijdag 18 juni 2027 stappen we met een groep collega's op de fiets om aandacht én actie te vragen voor het klimaat. We rijden langs de 'toekomstige' kustlijn die in Nederland ontstaat als we te weinig doen tegen klimaatverandering. Samen halen we geld op voor Trees for All. Fiets je met ons mee? Kies uit 40, 100, 125 of 250 km. Inschrijven doe je via https://climateclassic.nl/
+> [ORGANISATIE] doet mee aan de Climate Classic! Op vrijdag 18 juni 2027 stappen we met een groep collega's op de fiets om aandacht én actie te vragen voor het klimaat. We rijden langs de 'toekomstige' kustlijn die in Nederland ontstaat als we te weinig doen tegen klimaatverandering. Samen halen we geld op voor Trees for All. Fiets je met ons mee? Kies uit 40, 100, 125 of 250 km. Inschrijven doe je via <a href="https://climateclassic.nl/" target="_blank" rel="noopener">https:<span>//</span>climateclassic.nl/</a>
 
 ### English version
 
-> The Climate Classic: cycle for the climate! On Friday 18 June 2027, join thousands of cyclists riding along the Netherlands' future coastline, raising awareness and inspiring action for the climate. Choose 40, 100, 125 or 250 km, starting in Groningen, Breda or De Bilt. New this year: a 100 km group ride in one big peloton. Together we cycle for a better future and raise funds for Trees for All. Will you join us? [Register now](https://climateclassic.nl/) for the Climate Classic.
+> The Climate Classic: cycle for the climate! On Friday 18 June 2027, join thousands of cyclists riding along the Netherlands' future coastline, raising awareness and inspiring action for the climate. Choose 40, 100, 125 or 250 km, starting in Groningen, Breda or De Bilt. New this year: a 100 km group ride in one big peloton. Together we cycle for a better future and raise funds for Trees for All. Will you join us? <a href="https://climateclassic.nl/" target="_blank" rel="noopener">Register now</a> for the Climate Classic.
 
 ## Signal / WhatsApp-bericht
 
@@ -48,7 +54,7 @@ Print onderstaande poster (op gerecycled papier) en hang deze op in je bedrijfsk
 >
 > Ik zou het ontzettend leuk vinden als jij / jullie / &lt;naam organisatie&gt; ook meefietsen, want samen maken we nog meer impact! Je kunt kiezen uit 40, 100, 125 of 250 km, met startlocaties in Groningen, Breda of De Bilt.
 >
-> Via deze link vind je alle informatie en kun je jezelf (of je bedrijfsteam) inschrijven: https://climateclassic.nl/
+> Via deze link vind je alle informatie en kun je jezelf (of je bedrijfsteam) inschrijven: <a href="https://climateclassic.nl/" target="_blank" rel="noopener">https:<span>//</span>climateclassic.nl/</a>
 >
 > Zouden jullie het leuk vinden mee te fietsen?
 >
@@ -72,19 +78,19 @@ Print onderstaande poster (op gerecycled papier) en hang deze op in je bedrijfsk
 
 Via de knop hieronder vind je onze Google Drive-map met daarin enkele topfoto's die je kunt gebruiken voor je nieuwsbrief, social media of website! Wil je ze voor overige promotionele doeleinden gebruiken? Stuur dan even een mailtje naar [info@cycling4climate.nl](mailto:info@cycling4climate.nl).
 
-<div class="buttons"><a href="https://drive.google.com/drive/folders/1x45Ypc5EcstBKZofQyPD-oNBhN-Z1kYo?usp=sharing" rel="noopener">Download foto's</a><a href="https://drive.google.com/drive/folders/1x45Ypc5EcstBKZofQyPD-oNBhN-Z1kYo?usp=sharing" rel="noopener">Download infographic</a></div>
+<div class="buttons"><a href="https://drive.google.com/drive/folders/1x45Ypc5EcstBKZofQyPD-oNBhN-Z1kYo?usp=sharing" target="_blank" rel="noopener">Download foto's</a><a href="https://drive.google.com/drive/folders/1x45Ypc5EcstBKZofQyPD-oNBhN-Z1kYo?usp=sharing" target="_blank" rel="noopener">Download infographic</a></div>
 
 ## Promotievideo
 
 Via de knop hieronder vind je onze promotievideo met daarin uitgelegd waarom we geld ophalen voor Trees for All. Daarnaast nog twee (oudere) video's die laten zien waarom we doen wat we doen. Je kunt deze gebruiken voor je nieuwsbrief, social media of website! Wil je ze voor overige promotionele doeleinden gebruiken? Stuur dan even een mailtje naar [info@cycling4climate.nl](mailto:info@cycling4climate.nl).
 
-<div class="buttons"><a class="todo" href="#">Bekijk lange video [video Trees for All 2027]</a><a class="todo" href="#">Bekijk korte video [video Trees for All 2027]</a><a href="https://www.youtube.com/watch?v=nXeoZOwiMOg" rel="noopener">Bekijk mini-docu</a><a href="https://www.youtube.com/watch?v=hQrBnML22d0" rel="noopener">Bekijk voorbereidingsvideo</a></div>
+<div class="buttons"><a class="todo" href="#">Bekijk lange video [video Trees for All 2027]</a><a class="todo" href="#">Bekijk korte video [video Trees for All 2027]</a><a href="https://www.youtube.com/watch?v=nXeoZOwiMOg" target="_blank" rel="noopener">Bekijk mini-docu</a><a href="https://www.youtube.com/watch?v=hQrBnML22d0" target="_blank" rel="noopener">Bekijk voorbereidingsvideo</a></div>
 
 ## Social media content
 
 Hier vind je visuals, een korte promovideo van 15 seconden en teksten om te delen op social media. Klik op de knop hieronder om ze te downloaden.
 
-<div class="buttons"><a href="https://drive.google.com/drive/folders/1Bkeuy3N9-Zyr_aHOSVUetS6Js6o7bGVX?usp=sharing" rel="noopener">Download afbeeldingen</a><a href="https://drive.google.com/drive/folders/19lmNPYFac_OEMMhwI0wtWa_sL86-M4qC?usp=drive_link" rel="noopener">Download promovideo</a></div>
+<div class="buttons"><a href="https://drive.google.com/drive/folders/1Bkeuy3N9-Zyr_aHOSVUetS6Js6o7bGVX?usp=sharing" target="_blank" rel="noopener">Download afbeeldingen</a><a href="https://drive.google.com/drive/folders/19lmNPYFac_OEMMhwI0wtWa_sL86-M4qC?usp=drive_link" target="_blank" rel="noopener">Download promovideo</a></div>
 
 ### Versie 1: Doe mee
 
@@ -101,8 +107,8 @@ Hier vind je visuals, een korte promovideo van 15 seconden en teksten om te dele
 
 ### Versie 2: Wij doen mee
 
-> [ORGANISATIE] doet mee aan de Climate Classic! Op vrijdag 18 juni 2027 stappen we met een groep collega's van [ORGANISATIE] op de fiets om aandacht én actie te vragen voor het klimaat. We rijden langs de 'toekomstige' kustlijn die in Nederland ontstaat als we te weinig doen tegen klimaatverandering. Samen fietsen we voor meer klimaatactie en halen we geld op voor Trees for All! Fiets je met ons mee? Kies uit 40, 100, 125 of 250 km. Inschrijven doe je via https://climateclassic.nl/ #ClimateClassic #Cycling4Climate
+> [ORGANISATIE] doet mee aan de Climate Classic! Op vrijdag 18 juni 2027 stappen we met een groep collega's van [ORGANISATIE] op de fiets om aandacht én actie te vragen voor het klimaat. We rijden langs de 'toekomstige' kustlijn die in Nederland ontstaat als we te weinig doen tegen klimaatverandering. Samen fietsen we voor meer klimaatactie en halen we geld op voor Trees for All! Fiets je met ons mee? Kies uit 40, 100, 125 of 250 km. Inschrijven doe je via <a href="https://climateclassic.nl/" target="_blank" rel="noopener">https:<span>//</span>climateclassic.nl/</a> #ClimateClassic #Cycling4Climate
 
 ## Logo's
 
-<div class="buttons"><a href="https://drive.google.com/drive/folders/1_4QfEy0SLqRijEYvK9rgvlIv8RQLF5WJ?usp=sharing" rel="noopener">Download logo's</a></div>
+<div class="buttons"><a href="https://drive.google.com/drive/folders/1_4QfEy0SLqRijEYvK9rgvlIv8RQLF5WJ?usp=sharing" target="_blank" rel="noopener">Download logo's</a></div>

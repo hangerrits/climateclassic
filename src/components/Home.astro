@@ -1,5 +1,6 @@
 ---
 import Site from '../layouts/Site.astro';
+import PartnerLogos from './PartnerLogos.astro';
 import { nl } from '../i18n/nl';
 import { en } from '../i18n/en';
 import { LINKS } from '../config';
@@ -20,7 +21,6 @@ const t = lang === 'nl' ? nl : en;
         <a class="pill pill-white" href={LINKS.donateNow}>{t.donateNow}</a>
         <a class="pill pill-line-light" href={LINKS.donate}>{t.donate}</a>
       </div>
-      <p class="opens">{t.opens.before} <a href={LINKS.notifyForm} rel="noopener">{t.opens.link}</a> {t.opens.after}</p>
     </div>
   </section>
   <div class="cs band-96" aria-hidden="true"></div>
@@ -52,9 +52,9 @@ const t = lang === 'nl' ? nl : en;
     <div class="wrap stack" style="align-items:stretch;gap:40px">
       <div style="max-width:760px">
         <h2>{t.dist.title}</h2>
-        <p class="lead" style="margin-top:16px">{t.dist.text}</p>
+        <p class="lead" style="margin-top:16px">{t.dist.text} <strong>{t.dist.newLabel}</strong> {t.dist.newText}</p>
       </div>
-      <div class="cards" style="grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));align-items:start">
+      <div class="start-grid">
         {t.dist.groups.map((g) => (
           <article class="start-card">
             <div class="cs band-8" aria-hidden="true" style="height:10px"></div>
@@ -129,14 +129,14 @@ const t = lang === 'nl' ? nl : en;
   <section class="section" style="padding-block:80px">
     <div class="wrap stack" style="align-items:flex-start;gap:24px">
       <h2>{t.impression.title}</h2>
-      <p class="partners-note">{t.impression.note}</p>
+      <a class="pill pill-dark" href={LINKS.impression}>{t.impression.cta}</a>
     </div>
   </section>
 
   <section class="section bg-soft" style="padding-block:80px" id="partners">
     <div class="wrap stack" style="align-items:flex-start;gap:24px">
       <span class="kicker">{t.partners.title}</span>
-      <p class="partners-note">{t.partners.note}</p>
+      <PartnerLogos />
       <a class="textlink" href={LINKS.partners}>{t.partners.more}</a>
     </div>
   </section>
@@ -146,7 +146,7 @@ const t = lang === 'nl' ? nl : en;
       <h2 class="big">{t.cta.title}</h2>
       <p class="lead" style="font-size:20px">{t.cta.text}</p>
       <a class="pill pill-red" href={LINKS.register}>{t.register}</a>
-      <p style="max-width:560px;line-height:1.6;font-size:14px;margin-top:24px">{t.stripes.text} <a href={LINKS.stripesInfo} style="text-decoration:underline" rel="noopener">{t.stripes.link}</a></p>
+      <p style="max-width:560px;line-height:1.6;font-size:14px;margin-top:24px">{t.stripes.text} <a href={LINKS.stripesInfo} style="text-decoration:underline" target="_blank" rel="noopener">{t.stripes.link}</a></p>
     </div>
   </section>
 </Site>

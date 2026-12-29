@@ -14,6 +14,8 @@ Hieronder vind je de voorlopige routes. De definitieve routes delen we voor de s
 
 ## Overzicht routes
 
+![Kaart van Nederland met de routes van de Climate Classic op 18 juni 2027: 40 km inspiratietocht en 100 km pelotonstocht vanaf De Bilt, 125 km vanuit Breda of De Bilt en 250 km vanuit Groningen of De Bilt via Zwolle](../../assets/routekaart-2027.png)
+
 | Route | Start | Starttijd | Verzorgingsposten | Navigatie |
 | --- | --- | --- | --- | --- |
 | [Inspiratieroute 40 km](/routes/inspiratieroute/) | De Bilt | 10:00 – 11:00 | Inspiratiestops <mark>[n.t.b.]</mark> | Uitgepijld + GPX |

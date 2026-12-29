@@ -1,24 +1,13 @@
 ---
 layout: ../layouts/Page.astro
 title: Partners
+partnerLogos: true
 description: De Climate Classic wordt mede mogelijk gemaakt door onze partners. Lees meer over de organisaties die de Climate Classic steunen.
 ---
-
-<mark>[Teksten van 2026. Per partner checken of die in 2027 meedoet en of de tekst nog klopt. Logo's communicatiepartners en organisatiepartners toevoegen.]</mark>
 
 De Climate Classic wordt mede mogelijk gemaakt door onze communicatiepartners en organisatiepartners.
 
 Met jouw organisatie een bijdrage leveren aan het klimaat en gezondheid én een sportieve teamprestatie neerzetten? [Lees hier meer over de mogelijkheden.](https://cycling4climate.nl/partner-worden/)
-
-## Univé
-
-Verzekeringscoöperatie Univé heeft zich als gouden partner verbonden aan de Climate Classic. Voor, tijdens en na de fietstocht zullen ze prominent aanwezig zijn in de uitingen van Cycling 4 Climate.
-
-We zijn ontzettend blij met Univé als partner en we verwelkomen hen dan ook van harte in onze duurzame wielercommunity. We kijken ernaar uit om er samen een geweldige editie van de Climate Classic van te maken. Met veel aandacht voor de aanpak van klimaatverandering en met positieve betrokkenheid van de Univé-fietsers.
-
-Univé heeft een rijke historie als het gaat om de ondersteuning van sportevenementen. Als 'Supporter van Sport' zetten ze zich in om sporten voor iedereen mogelijk te maken. Van jong tot oud, met of zonder beperking en zowel lokaal als landelijk. Als coöperatie staat het belang van leden voorop. Zowel als het gaat om het voorkomen en beperken van leed en schade, als door leden bij te staan als er al schade is ontstaan. Dit doet Univé op een duurzame wijze, rekening houdend met mens, milieu en leefomgeving.
-
-Directeur Johan van den Neste van Univé is enthousiast: "Als coöperatie die zich inzet voor het ledenbelang en voor de toegankelijkheid van sport, worden we vol overtuiging partner van de Climate Classic. Zo kunnen we samen op sportieve en positieve wijze aandacht vragen voor klimaatverandering en de gevolgen daarvan voor de maatschappij." Univé fietst met een grote groep collega's mee aan de Climate Classic. Daarnaast verzorgen ze ook een pauzestop voor alle deelnemers langs de route bij hun hoofdkantoor in Zwolle.
 
 ## TBI
 
@@ -51,10 +40,6 @@ Backroads is 's werelds toonaangevende aanbieder van actieve reizen en creëert 
 ## Enlit
 
 Het Enlit-team werkt met veel plezier samen met de Climate Classic aan het verhogen van bewustzijn rondom klimaatverandering. Als platform waar de Europese energiesector zowel digitaal als fysiek samenkomt, streven wij er met onze partners naar om iedereen mee te nemen en zo de energietransitie op een eerlijke manier te versnellen. Samen staan we sterk en kunnen we enorm veel voor elkaar krijgen!
-
-## Merosch
-
-Merosch: adviseurs voor de duurzame gebouwde omgeving. Het moet en kan beter. Met die gedachte zetten onze realistische idealisten zich elke dag in om de transitie naar een duurzame gebouwde omgeving te versnellen. Om klimaatdoelen te halen, moet de uitstoot in de bouwsector sterk verminderen. Daarbij zoeken we radicale verbinding op: soms schuurt het om verder te komen. We leggen de lat voor onszelf en voor onze opdrachtgevers hoog: we gaan voor minimaal CO₂-neutrale projecten en werken hard om zo met elkaar onder de 1,7 °C opwarming te blijven. Zodat de toekomstige kustlijn waarlangs we straks fietsen voor Cycling 4 Climate, denkbeeldig blijft.
 
 ## Enexis
 

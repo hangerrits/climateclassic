@@ -39,5 +39,3 @@ Hier vind je visuals, een korte promovideo van 15 seconden en teksten om te dele
 <div class="buttons"><a href="https://drive.google.com/drive/folders/1Bkeuy3N9-Zyr_aHOSVUetS6Js6o7bGVX?usp=sharing" rel="noopener">Bekijk social media content</a></div>
 
 Vragen over deze toolkit of tips? Deel ze via [info@cycling4climate.nl](mailto:info@cycling4climate.nl).
-
-<div class="buttons"><a class="todo" href="#">Ga naar donatieplatform [link Supporta toevoegen]</a></div>

@@ -1,14 +1,14 @@
 ---
 layout: ../layouts/Page.astro
 title: Veelgestelde vragen
-description: Antwoorden op veelgestelde vragen over de Climate Classic 2027, over inschrijven, annuleren, kleding, routes, bagage, vervoer en je donatiepagina.
+description: Antwoorden op veelgestelde vragen over de Climate Classic 2027, over inschrijven, annuleren, kleding, routes, bagage en vervoer.
 ---
 
 ## Inschrijven en annuleren
 
 ### Tot wanneer kan ik me inschrijven?
 
-Je kunt je inschrijven tot en met <mark>[datum]</mark> juni 2027. Let op: vol is vol.
+Je kunt je inschrijven tot en met 16 juni 2027. Let op: vol is vol.
 
 ### Kunnen we ons ook als duo inschrijven?
 
@@ -80,7 +80,7 @@ We hebben een hitteprotocol. Bij extreme hitte vervroegen we de start in Groning
 
 ### Welke voeding kan ik verwachten onderweg?
 
-Bij de start is koffie en thee, en kun je bananen en repen meenemen. Onderweg is er één verzorgingspost (bij de 250 km drie). Neem dus zelf ook voldoende eten en drinken mee. Bij de finish krijg je een consumptiemunt voor een drankje. Bedrijventeams krijgen een pastasalade; individuele deelnemers kunnen een pastasalade bijboeken voor € 20. Geef allergieën en dieetwensen door bij je inschrijving.
+Bij de start is koffie en thee, en kun je bananen en repen meenemen. Onderweg is er één verzorgingspost (bij de 250 km drie). Neem dus zelf ook voldoende eten en drinken mee. Bedrijventeams krijgen een pastasalade; individuele deelnemers kunnen een pastasalade bijboeken voor € 20. Geef allergieën en dieetwensen door bij je inschrijving.
 
 ### Waar vind ik de route?
 
@@ -106,26 +106,8 @@ Start je om 8:00 uur, dan kun je met de eerste treinen naar Breda reizen. Er is 
 
 ### Hoe zit het met mijn bagage?
 
-Alleen bij de start in Groningen kun je bagage afgeven; wij brengen die naar de finish in De Bilt. Tijdens de tocht kun je niet bij je bagage, dus neem mee wat je onderweg nodig hebt. <mark>[De Bilt: bewaren mogelijk?]</mark>
+Alleen bij de start in Groningen kun je bagage afgeven; wij brengen die naar de finish in De Bilt. Tijdens de tocht kun je niet bij je bagage, dus neem mee wat je onderweg nodig hebt.
 
 ### Ik woon in Utrecht of omgeving
 
 Wacht geen moment, maar ga direct naar [www.rijne-energie.nl](https://www.rijne-energie.nl) en word lid van de leukste en grootste energiecoöperatie van Midden-Nederland. Samen gaan we het maken!
-
-## Donaties
-
-### Waar kan ik mijn persoonlijke donatiepagina vinden?
-
-Nadat je inschrijving compleet is, ontvang je binnen een week een mail met een link naar je persoonlijke donatiepagina op Supporta <mark>[link]</mark>.
-
-### Hoe kan ik mijn donatiepagina aanpassen?
-
-<mark>[Uitleg Supporta toevoegen; de huidige tekst gaat over Doneer Effectief.]</mark>
-
-### Hoe kan ik mijn team(naam) aanpassen?
-
-<mark>[Uitleg Supporta toevoegen; de huidige tekst verwijst naar contact@doneereffectief.nl.]</mark>
-
-### Ik fiets mee maar mijn donatiepagina staat er nog niet tussen
-
-Fiets je mee in een bedrijfsteam? Het is belangrijk dat de inschrijving in Atleta is gedaan en alle tickets zijn geclaimd door jullie teamleden. Pas dan kunnen wij de persoonlijke donatiepagina's aanmaken voor jou en je teamleden. Heb je een individuele inschrijving gedaan en heb je na 2 weken nog geen link ontvangen? Stuur dan even een mailtje naar [info@cycling4climate.nl](mailto:info@cycling4climate.nl).

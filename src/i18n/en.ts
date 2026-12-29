@@ -50,11 +50,6 @@ export const en: Content = {
   heroText:
     'Ride together with thousands of others along the ‘future’ coastline of the Netherlands: the coastline that appears if sea levels keep rising because of global warming.',
   heroAlt: 'Cyclists on the dyke during the Climate Classic, with the climate stripes across the horizon',
-  opens: {
-    before: 'Registration opens on Monday 4 January. Want to stay informed? Fill in',
-    link: 'this form',
-    after: 'and you will be the first to know.',
-  },
   together: {
     title: 'Together we ride for more climate action',
     text: 'Last century sea levels already rose by 20 centimetres. This century they could rise by up to another 2.5 metres*. We must prevent that at all costs. You contribute by riding along, making a Climate Pledge and getting sponsored for Trees for All.',
@@ -65,22 +60,24 @@ export const en: Content = {
     steps: [
       { icon: '/img/step1.png', title: 'Choose your distance', text: 'With 4 distances and 3 start locations there is a suitable ride for everyone. Everyone finishes together in De Bilt.' },
       { icon: '/img/step2.png', title: 'Make a Climate Pledge', text: 'Change starts with yourself. When you register you choose one solid climate pledge from six themes: what will you do for the climate?' },
-      { icon: '/img/step3.png', title: 'Get sponsored', text: 'We raise money for Trees for All, which plants and restores forests in the Netherlands and abroad.' },
+      { icon: '/img/step3.png', title: 'Help plant trees', text: 'This year we are raising as much money as possible for Trees for All, which plants and restores forests.' },
     ],
   },
   dist: {
     title: 'A distance for everyone',
-    text: 'Choose 40, 100, 125 or 250 km. Start in Groningen, Breda or De Bilt and finish together with all other participants at the KNMI in De Bilt. New this year: the 100 km peloton ride, where you ride together in one big, escorted peloton.',
+    text: 'Choose 40, 100, 125 or 250 km. Start in Groningen, Breda or De Bilt and finish together with all other participants at the KNMI in De Bilt.',
+    newLabel: 'New this year:',
+    newText: 'the 100 km peloton ride, where you ride together in one big, escorted peloton.',
     regSelf: 'Register yourself now! >',
     regCompany: 'Register your company now! >',
     groups: [
       {
-        start: 'Start in Groningen',
-        routes: [{ km: '250', name: 'Groningen – De Bilt', tag: '', href: LINKS.routes }],
-      },
-      {
         start: 'Start in Breda',
         routes: [{ km: '125', name: 'Breda – De Bilt', tag: '', href: LINKS.routes }],
+      },
+      {
+        start: 'Start in Groningen',
+        routes: [{ km: '250', name: 'Groningen – De Bilt', tag: '', href: LINKS.routes }],
       },
       {
         start: 'Start in De Bilt',
@@ -119,11 +116,11 @@ export const en: Content = {
     { text: 'I am afraid this problem has to get even worse before people realise it is a real problem.', who: 'Eva, data scientist and climate activist' },
     { text: '20 years ago it was just a graph; now you feel that graph coming true.', who: 'Ivo, advocate' },
   ],
-  impression: { title: 'Impression of the 2026 edition', note: 'Video of the 2026 edition to follow' },
-  partners: { title: 'THE CLIMATE CLASSIC IS MADE POSSIBLE BY:', note: 'Partner logos for 2027 to follow', more: 'See our partners' },
+  impression: { title: 'Impression of the 2026 edition', cta: 'View the photos' },
+  partners: { title: 'THE CLIMATE CLASSIC IS MADE POSSIBLE BY:', more: 'See our partners' },
   cta: {
     title: 'Time to take action!',
-    text: 'The only way to help the planet is by taking action. Register, make a Climate Pledge and ride for Trees for All.',
+    text: 'Climate change is here and now. The best time to take action was yesterday, but today is perfect too! Ride along, make a climate pledge and donate for more nature through Trees for All.',
   },
   stripes: {
     text: 'The stripes in the background show global temperature change since 1850.',

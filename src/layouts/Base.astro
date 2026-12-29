@@ -32,6 +32,10 @@ const canonical = new URL(Astro.url.pathname, site).toString();
     <meta property="og:image" content={og} />
     <meta property="og:locale" content={lang === 'nl' ? 'nl_NL' : 'en_US'} />
     <meta name="twitter:card" content="summary_large_image" />
+    {/* Atleta widget: links to the Atleta event page open in a pop-up on the site */}
+    <script is:inline type="text/javascript">
+      !function(){var e=document.getElementsByTagName("script")[0],t=document.createElement("script");t.src="https://cdn.atleta.cc/embed/widget.js";var n=document.querySelector("[nonce]");n&&t.setAttribute("nonce",n.nonce||n.getAttribute("nonce")),e.parentNode.insertBefore(t,e)}();
+    </script>
     <meta name="generator" content={Astro.generator} />
   </head>
   <body>

@@ -112,8 +112,6 @@ h2 { font-size: clamp(30px, 4vw, 40px); line-height: 1.15; font-weight: 700; let
 /* --- 2027 additions: dropdown nav, start cards, text pages --- */
 .pill-white { background: #fff; color: var(--brand-strong); }
 .textlink { text-decoration: underline; font-weight: 500; }
-.hero .opens { margin-top: 24px; font-size: 16px; max-width: 640px; }
-.hero .opens a { text-decoration: underline; }
 .nav-desktop .item { position: relative; padding-block: 10px; }
 .nav-desktop .sub { display: none; position: absolute; top: 100%; left: -16px; margin: 0; padding: 8px; list-style: none; background: #fff; border-radius: 12px; box-shadow: 0 8px 32px rgba(8, 48, 107, .2); min-width: 240px; z-index: 60; }
 .nav-desktop .item:hover .sub, .nav-desktop .item:focus-within .sub { display: block; }
@@ -123,6 +121,12 @@ h2 { font-size: clamp(30px, 4vw, 40px); line-height: 1.15; font-weight: 700; let
 .mnav ul ul { position: static; box-shadow: none; padding: 0 0 4px 16px; min-width: 0; border-radius: 0; max-height: none; }
 .mnav ul ul a { padding: 8px 16px; font-weight: 400; font-size: 14px; }
 
+/* Breda and Groningen stacked on the left, De Bilt (last card) on the right */
+.start-grid { display: grid; gap: 24px; }
+@media (min-width: 720px) {
+  .start-grid { grid-template-columns: 1fr 1fr; }
+  .start-grid .start-card:last-child { grid-column: 2; grid-row: 1 / span 2; }
+}
 .start-card { background: #fff; border-radius: 16px; overflow: hidden; }
 .start-card .info { padding: 24px; }
 .start-card .start { font-size: 13px; font-weight: 700; letter-spacing: 1.5px; color: var(--accent); text-transform: uppercase; }
@@ -166,3 +170,40 @@ mark { background: #fff3a3; color: inherit; padding: 1px 4px; border-radius: 4px
 .prose .ticket h3 { margin-top: 0; font-size: 20px; }
 .prose .ticket .price { font-weight: 700; font-size: 17px; color: var(--accent); margin-top: 8px; }
 .prose .ticket ul { padding-left: 20px; }
+
+/* Photo page */
+.gallery { display: grid; gap: 16px; grid-template-columns: repeat(auto-fill, minmax(min(100%, 300px), 1fr)); }
+.gallery img { width: 100%; height: auto; aspect-ratio: 3 / 2; object-fit: cover; border-radius: 12px; }
+.gallery a:hover img { filter: brightness(1.06); }
+.credits { margin-top: 24px; font-size: 14px; }
+
+/* Partner logos */
+.partner-logos, .prose .partner-logos { list-style: none; margin: 0; padding: 0; width: 100%; display: grid; gap: 16px; grid-template-columns: repeat(2, 1fr); }
+.partner-logos li, .prose .partner-logos li { margin: 0; background: #fff; border: 1px solid var(--brand-soft); border-radius: 16px; height: 140px; padding: 20px; display: flex; align-items: center; justify-content: center; }
+.partner-logos img { max-width: min(100%, 190px); max-height: 100px; width: auto; height: auto; object-fit: contain; }
+@media (min-width: 720px) { .partner-logos, .prose .partner-logos { grid-template-columns: repeat(4, 1fr); } }
+.prose .partner-logos + * { margin-top: 32px; }
+
+.prose img { border-radius: 16px; height: auto; }
+.prose .partner-logos img { border-radius: 0; }
+.prose .product-shot img { width: 100%; max-width: 420px; margin-inline: auto; border-radius: 0; }
+.prose .product-shot.small img { max-width: 280px; }
+
+/* Size charts */
+.size-chart { display: grid; gap: 24px; align-items: center; }
+.prose .size-chart img { height: 300px; width: auto; margin-inline: auto; border-radius: 0; }
+.size-table { overflow-x: auto; min-width: 0; border: 1px solid var(--brand-soft); border-radius: 16px; }
+.prose .size-table table { display: table; width: 100%; font-variant-numeric: tabular-nums; }
+.prose .size-table th, .prose .size-table td { padding: 16px 10px; text-align: center; }
+.prose .size-table th:first-child { text-align: left; padding-left: 16px; position: sticky; left: 0; background: #fff; }
+.prose .size-table thead th, .prose .size-table thead th:first-child { background: var(--brand-strong); color: #fff; }
+.prose .size-table tbody tr:last-child > * { border-bottom: 0; }
+.size-table .dot { display: inline-block; width: 26px; line-height: 26px; margin-right: 6px; border-radius: 50%; text-align: center; font-size: 13px; background: var(--brand-strong); color: #fff; }
+@media (min-width: 720px) { .size-chart { grid-template-columns: 120px minmax(0, 1fr); } }
+
+.prose .poster { display: block; max-width: 460px; }
+
+.prose .ticket { display: flex; flex-direction: column; }
+.prose .ticket .cta { margin-top: auto; padding-top: 20px; }
+.prose .ticket .cta a { display: block; text-align: center; font-weight: 700; padding: 12px 24px; border-radius: 999px; background: var(--accent); color: #fff; text-decoration: none; }
+.prose .ticket .cta a:hover { filter: brightness(1.1); }

@@ -31,25 +31,32 @@ Bedrijventeams die hun inschrijving uiterlijk maandag 31 mei compleet hebben, kr
 
 ## Climate Stripes fietsshirt
 
-Het Climate Stripes wielershirt wordt gemaakt door Velor, een jong duurzaam bedrijf dat als missie heeft de fietskledingindustrie te verduurzamen. En dat willen wij ook!
+<div class="product-shot">
+
+![Voorkant van het Climate Stripes fietsshirt met klimaatstrepen van rood naar blauw, een donkerblauwe hals en het logo van Cycling 4 Climate](../assets/climate-stripes-shirt.png)
+
+</div>
+
+Het Climate Stripes wielershirt wordt gemaakt door Velor, een Nederlands-Franse start-/scale-up met een duidelijke missie: de fietskledingindustrie verduurzamen. Die missie delen wij!
 
 ### In het kort
 
 - 93% gerecycled polyester, 7% elastaan
-- Ademend materiaal in de body
-- Elastisch materiaal in de mouwen voor optimale fit
-- Netjes aansluitend, met rode hals
-- Drie achterzakjes, plus een klein zakje met rits voor je sleutels
-
-Het shirt met korte mouwen uit de Pure-lijn is gemaakt van hoogwaardige, innovatieve Italiaanse stoffen. Deze zijn gemaakt van 93% gerecycled polyester, waarvan 20% uit de Middellandse Zee. Hierdoor heeft het materiaal 50% lagere ecologische voetafdruk in vergelijking met andere shirtjes. De stof is zeer comfortabel, goed ademend en heeft een uitstekende pasvorm. Er is ook aan praktische zaken gedacht: op de rug vind je drie gewone zakjes, plus een extra zakje met een ritssluiting om je waardevolle spullen te beschermen. Daarnaast zorgen ritsbeschermers, zogenaamde zipperpockets, ervoor dat de ritsen je huid niet irriteren. En weet je wat het mooie is aan de ritsen? Ook deze zijn gemaakt van gerecyclede materialen!
-
-De stoffen zijn gecertificeerd volgens de GRS-standaard, BLUESIGN®-, OEKO-TEX®- en ISO 14001-normen, wat een duurzame productie en volledige traceerbaarheid in de hele waardeketen garandeert.
-
-Velor is een Nederlands fietskledingmerk van de broers Florian en Mickaël Jardin, Peter Roozemond en voormalig prof-wielrenner Tom Leezer. Velor heeft als missie de fietskledingindustrie te veranderen door echt duurzame fietskleding te ontwikkelen.
+- De voetafdruk is 50% lager dan die van andere shirts
+- Ademende body en elastische mouwen voor een goede pasvorm
+- Drie achterzakken plus een ritszakje voor je sleutels
+- Ritsen van gerecycled materiaal, met ritsbeschermers tegen irritatie
+- Gecertificeerd volgens GRS, BLUESIGN®, OEKO-TEX® en ISO 14001
 
 Bekijk de [maattabel](#maattabel-wielershirt) onderaan deze pagina.
 
 ## Climate Stripes fietssokken
+
+<div class="product-shot small">
+
+![Climate Stripes fietssok met klimaatstrepen op de schacht en een donkerblauwe voet met de tekst Cycling 4 Climate](../assets/climate-stripes-sokken.png)
+
+</div>
 
 ### Maatvoering
 
@@ -62,8 +69,40 @@ Beschikbaar in de maten:
 
 ## C4C fietsbroek
 
-Wil je een fijne duurzame fietsbroek die goed past bij je Climate Stripes shirt? Bestel die dan bij Velor op [www.velor-cycling.com](https://www.velor-cycling.com).
+Wil je een fijne duurzame fietsbroek die goed past bij je Climate Stripes shirt? Bestel die dan bij Velor op [www.velor-cycling.com](https://www.velor-cycling.com), gebruik C4C20 en je krijgt een duurzame korting!
 
 ## Maattabel wielershirt
 
-<mark>[afbeelding maattabel overnemen van de huidige site]</mark>
+Alle maten zijn lichaamsmaten in centimeters.
+
+### Heren
+
+<div class="size-chart">
+<img src="/img/maat-heren.svg" alt="Heren: meetpunten A borstomvang, B taille en C heupen" width="160" height="444" loading="lazy">
+<div class="size-table" role="region" aria-label="Maattabel heren" tabindex="0">
+<table>
+<thead><tr><th scope="col">Maat</th><th scope="col">XXS</th><th scope="col">XS</th><th scope="col">S</th><th scope="col">M</th><th scope="col">L</th><th scope="col">XL</th><th scope="col">2XL</th><th scope="col">3XL</th><th scope="col">4XL</th></tr></thead>
+<tbody>
+<tr><th scope="row"><span class="dot">A</span> Borst</th><td>86</td><td>90</td><td>94</td><td>98</td><td>102</td><td>106</td><td>114</td><td>122</td><td>130</td></tr>
+<tr><th scope="row"><span class="dot">B</span> Taille</th><td>74</td><td>78</td><td>82</td><td>86</td><td>90</td><td>94</td><td>102</td><td>110</td><td>118</td></tr>
+<tr><th scope="row"><span class="dot">C</span> Heupen</th><td>87</td><td>91</td><td>95</td><td>99</td><td>103</td><td>107</td><td>115</td><td>123</td><td>131</td></tr>
+</tbody>
+</table>
+</div>
+</div>
+
+### Dames
+
+<div class="size-chart">
+<img src="/img/maat-dames.svg" alt="Dames: meetpunten A borstomvang, B taille en C heupen" width="160" height="444" loading="lazy">
+<div class="size-table" role="region" aria-label="Maattabel dames" tabindex="0">
+<table>
+<thead><tr><th scope="col">Maat</th><th scope="col">XXS</th><th scope="col">XS</th><th scope="col">S</th><th scope="col">M</th><th scope="col">L</th><th scope="col">XL</th><th scope="col">2XL</th><th scope="col">3XL</th><th scope="col">4XL</th></tr></thead>
+<tbody>
+<tr><th scope="row"><span class="dot">A</span> Borst</th><td>84</td><td>88</td><td>92</td><td>96</td><td>100</td><td>104</td><td>112</td><td>120</td><td>128</td></tr>
+<tr><th scope="row"><span class="dot">B</span> Taille</th><td>72</td><td>76</td><td>80</td><td>84</td><td>88</td><td>92</td><td>100</td><td>108</td><td>116</td></tr>
+<tr><th scope="row"><span class="dot">C</span> Heupen</th><td>85</td><td>89</td><td>93</td><td>97</td><td>101</td><td>104</td><td>113</td><td>121</td><td>129</td></tr>
+</tbody>
+</table>
+</div>
+</div>
