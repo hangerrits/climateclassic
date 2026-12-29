@@ -9,8 +9,6 @@ export const LINKS = {
   // TODO: Supporta-donatiepagina 2027 (nog niet bekend); verwijst nu naar de doelpagina
   donate: '/doel/',
   donateNow: '/doel/',
-  // TODO: checken. Overgenomen van de huidige site; dit is een bewerk-link van het Google-formulier
-  notifyForm: 'https://docs.google.com/forms/d/1sESKf6GxBM_o2MqGkWHx8B6SlkhnmBjlfsifIEAirPw/edit?ts=6a330447',
   routes: '/routes/',
   peloton: '/routes/pelotonstocht/',
   inspiration: '/routes/inspiratieroute/',
@@ -23,6 +21,7 @@ export const LINKS = {
   toolkit: '/toolkit/',
   mediakit: '/mediakit/',
   info: '/deelnemersinformatie/',
+  impression: '/impressie-2026/',
   partners: '/partners/',
   contact: '/contact/',
   faq: '/veelgestelde-vragen/',

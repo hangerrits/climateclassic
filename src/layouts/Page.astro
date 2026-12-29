@@ -1,6 +1,7 @@
 ---
 // Layout for the Dutch text pages in src/pages/**/*.md
 import Site from './Site.astro';
+import PartnerLogos from '../components/PartnerLogos.astro';
 
 const { frontmatter } = Astro.props;
 const title = `${frontmatter.title} | Climate Classic 18 juni 2027`;
@@ -13,6 +14,7 @@ const title = `${frontmatter.title} | Climate Classic 18 juni 2027`;
     </div>
   </section>
   <article class="wrap prose">
+    {frontmatter.partnerLogos && <PartnerLogos />}
     <slot />
   </article>
 </Site>

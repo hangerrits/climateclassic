@@ -1,0 +1,66 @@
+---
+// Photo page. Photos live in src/assets/impressie-2026/ and are shown in file-name order;
+// they are resized automatically at build time. Add a description below for each new photo.
+import type { ImageMetadata } from 'astro';
+import { Image, getImage } from 'astro:assets';
+import Site from '../layouts/Site.astro';
+
+// Key = number at the start of the file name
+const alts: Record<string, string> = {
+  '01': 'Deelnemers verzamelen zich voor de start bij een kapel',
+  '02': 'Twee deelnemers in Climate Stripes shirt wachten op de start',
+  '03': 'Velomobielen op het gras tussen de deelnemers',
+  '04': 'Fietsers vertrekken onder de startboog',
+  '05': 'Groep fietsers op een fietspad in de ochtendmist',
+  '06': 'Fietsers en twee velomobielen rijden de mist in',
+  '07': 'Twee fietsers langs een mistig veld',
+  '08': 'Lange rij fietsers in de ochtendzon',
+  '09': 'Groep fietsers op het fietspad langs de snelweg, met een tuibrug op de achtergrond',
+  '10': 'Deelnemers pakken fruit bij een verzorgingspost',
+  '11': 'Groep fietsers op een landweg tussen de bomen',
+  '12': 'Groep fietsers op weg naar een sluizencomplex met windmolens',
+  '13': 'Deelnemers pauzeren aan picknicktafels',
+  '14': 'Lachende deelnemers tijdens een pauze',
+  '15': 'Juichende fietsers op een bosweg',
+  '16': 'Deelnemer komt aan onder de finishboog',
+  '17': 'Deelnemers rusten uit op gele zitzakken',
+  '18': 'Vrouw houdt een bord omhoog met de tekst: Klimaatactie begint bij beweging',
+  '19': 'Fietsers op de dijk achter roze bloemen',
+  '20': 'Deelnemers met hun fiets luisteren naar een spreker met microfoon',
+  '21': 'Juichende groepsfoto van een team',
+  '22': 'Twee deelnemers maken een selfie bij de finish',
+  '23': 'Vier deelnemers op het podium van Cycling 4 Climate',
+  '24': 'Juichende groep met een cheque van € 159.787,13 voor Solidaridad',
+  '25': 'Deelnemer met helm en zonnebril in Climate Stripes shirt',
+};
+// Vertical crop position for photos that are taller than 3:2 (default: center)
+const crop: Record<string, string> = { '18': '43%', '23': '0%', '24': '0%' };
+const credits = 'Bart Hoogland, Daphne Blankestijn, Kees Rutten, Maks Groeneveld en TBI Klimaattrein';
+
+const files = import.meta.glob<{ default: ImageMetadata }>('../assets/impressie-2026/*.{jpg,jpeg,png,webp}', { eager: true });
+const photos = await Promise.all(
+  Object.keys(files).sort().map(async (key) => {
+    const src = files[key].default;
+    const nr = key.split('/').pop()!.slice(0, 2);
+    const large = await getImage({ src, width: Math.min(1800, src.width), format: 'webp' });
+    return { src, nr, large: large.src, alt: alts[nr] ?? 'Climate Classic 2026' };
+  }),
+);
+---
+<Site lang="nl" title="Impressie editie 2026 | Climate Classic 18 juni 2027" description="Foto's van de Climate Classic 2026.">
+  <section class="stripes-section page-head">
+    <div class="wrap"><h1>Impressie editie 2026</h1></div>
+  </section>
+  <section class="section">
+    <div class="wrap">
+      <div class="gallery">
+        {photos.map((p, i) => (
+          <a href={p.large}>
+            <Image src={p.src} width={640} format="webp" alt={p.alt} loading={i < 6 ? 'eager' : 'lazy'} style={crop[p.nr] ? `object-position:50% ${crop[p.nr]}` : undefined} />
+          </a>
+        ))}
+      </div>
+      <p class="credits">Foto's: {credits}</p>
+    </div>
+  </section>
+</Site>

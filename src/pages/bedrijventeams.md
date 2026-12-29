@@ -21,14 +21,15 @@ Samen met je collega's bijdragen aan een beter klimaat? Schrijf je in als bedrij
 - Kleding vooraf per post toegestuurd (als jullie inschrijving uiterlijk maandag 31 mei compleet is)
 - GPX-bestand van de route (de 40 km wordt ook uitgepijld)
 - Medische en technische assistentie onderweg
-- Je maakt het mogelijk dat ook studenten kunnen meefietsen!
+- Jouw bedrijf maakt het mogelijk dat ook studenten kunnen meefietsen!
 
 ## Prijzen per persoon
 
 | Afstand | Shirt al in bezit | Met Climate Stripes shirt |
 | --- | --- | --- |
-| 40 km inspiratieroute | € 45,00 | <mark>[€ 100,00]</mark> |
-| 100 km pelotonstocht, 125 km en 250 km | € 75,00 | <mark>[€ 130,00]</mark> |
+| 40 km inspiratieroute | € 45,00 | € 100,00 |
+| 100 km pelotonstocht, 125 km en 250 km | € 75,00 | € 130,00 |
+| **Early bird tot 14 februari:** 100 km pelotonstocht, 125 km en 250 km | **€ 65,00** | **€ 120,00** |
 
 Bedragen zijn exclusief btw.
 
@@ -41,7 +42,3 @@ Je kunt het shirt ook huren voor € 20 excl. btw. De borg (€ 35) krijg je ter
 ## Tickets afschalen kan niet
 
 Start je teaminschrijving met het aantal deelnemers dat je ook echt verwacht. Tickets afschalen kan niet, extra tickets bijkopen wel.
-
-## Deelnemende bedrijventeams van 2027
-
-<mark>[logo's, vullen zich gaandeweg]</mark>

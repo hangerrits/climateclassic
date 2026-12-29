@@ -48,11 +48,6 @@ export const nl = {
   heroText:
     'Fiets samen met duizenden anderen langs de ‘toekomstige’ kustlijn van Nederland. De kustlijn die ontstaat als de zeespiegel verder stijgt door klimaatopwarming.',
   heroAlt: 'Fietsers op de dijk tijdens de Climate Classic, met de klimaatstrepen over de horizon',
-  opens: {
-    before: 'De inschrijving opent maandag 4 januari. Op de hoogte blijven? Vul',
-    link: 'dit formulier',
-    after: 'in en je hoort het als eerste.',
-  },
   together: {
     title: 'Samen fietsen we voor meer klimaatactie',
     text: 'De vorige eeuw steeg de zeespiegel al met 20 centimeter. Deze eeuw dreigt daar nog eens tot 2,5 meter bij te komen*. Dat moeten we koste wat kost voorkomen. Jij draagt bij door mee te fietsen, een Klimaatbelofte te doen en je te laten sponsoren voor Trees for All.',
@@ -63,22 +58,24 @@ export const nl = {
     steps: [
       { icon: '/img/step1.png', title: 'Kies jouw afstand', text: 'Met 4 afstanden en 3 startplaatsen is er voor iedereen een passende tocht. Iedereen finisht samen in De Bilt.' },
       { icon: '/img/step2.png', title: 'Doe een Klimaatbelofte', text: 'Verandering begint bij jezelf. Bij je inschrijving kies je één stevige klimaatbelofte uit zes thema’s: wat ga jij doen voor het klimaat?' },
-      { icon: '/img/step3.png', title: 'Laat jezelf sponsoren', text: 'We zamelen geld in voor Trees for All, dat bossen plant en herstelt in Nederland en daarbuiten.' },
+      { icon: '/img/step3.png', title: 'Help bomen planten', text: 'Dit jaar zamelen we zoveel mogelijk geld in voor Trees for All, dat bossen plant en herstelt.' },
     ],
   },
   dist: {
     title: 'Voor iedereen een passende afstand',
-    text: 'Kies uit 40, 100, 125 of 250 km. Start in Groningen, Breda of De Bilt en finish samen met alle andere deelnemers bij het KNMI in De Bilt. Nieuw dit jaar: de pelotonstocht van 100 km, waarin je samen in één groot, begeleid peloton fietst.',
+    text: 'Kies uit 40, 100, 125 of 250 km. Start in Groningen, Breda of De Bilt en finish samen met alle andere deelnemers bij het KNMI in De Bilt.',
+    newLabel: 'Nieuw dit jaar:',
+    newText: 'de pelotonstocht van 100 km, waarin je samen in één groot, begeleid peloton fietst.',
     regSelf: 'Schrijf je nu zelf in! >',
     regCompany: 'Schrijf je bedrijf nu in! >',
     groups: [
       {
-        start: 'Start in Groningen',
-        routes: [{ km: '250', name: 'Groningen – De Bilt', tag: '', href: LINKS.routes }],
-      },
-      {
         start: 'Start in Breda',
         routes: [{ km: '125', name: 'Breda – De Bilt', tag: '', href: LINKS.routes }],
+      },
+      {
+        start: 'Start in Groningen',
+        routes: [{ km: '250', name: 'Groningen – De Bilt', tag: '', href: LINKS.routes }],
       },
       {
         start: 'Start in De Bilt',
@@ -118,13 +115,11 @@ export const nl = {
     { text: 'Ik ben bang dat dit probleem nog erger moet worden voordat mensen beseffen dat dit een echt probleem is.', who: 'Eva, data scientist en klimaatactivist' },
     { text: '20 jaar geleden was het gewoon een grafiekje, nu voel je dat grafiekje waarheid worden.', who: 'Ivo, belangenbehartiger' },
   ],
-  // TODO: video van 2026 plaatsen
-  impression: { title: 'Impressie editie 2026', note: 'Video van de editie 2026 volgt' },
-  // TODO: logo's 2027 bijwerken, ingedeeld in communicatiepartners en organisatiepartners
-  partners: { title: 'DE CLIMATE CLASSIC WORDT MEDE MOGELIJK GEMAAKT DOOR:', note: 'Partnerlogo’s 2027 volgen', more: 'Bekijk onze partners' },
+  impression: { title: 'Impressie editie 2026', cta: 'Bekijk de foto’s' },
+  partners: { title: 'DE CLIMATE CLASSIC WORDT MEDE MOGELIJK GEMAAKT DOOR:', more: 'Bekijk onze partners' },
   cta: {
     title: 'Tijd om in actie te komen!',
-    text: 'De enige manier om de aarde te helpen is door actie te nemen. Schrijf je in, doe een Klimaatbelofte en fiets mee voor Trees for All.',
+    text: 'Klimaatverandering is hier en nu. Het beste moment om in actie te komen was gisteren, maar ook vandaag is perfect! Fiets mee, doe een klimaatbelofte en doneer voor meer natuur via Trees for All.',
   },
   stripes: {
     text: 'De strepen die je hier op de achtergrond ziet geven de wereldwijde temperatuurverandering weer sinds 1850.',

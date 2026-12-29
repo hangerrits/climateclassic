@@ -1,0 +1,26 @@
+---
+// Logos live in src/assets/partners/. Add a file there and a line here.
+import { Image } from 'astro:assets';
+import antea from '../assets/partners/antea-group.png';
+import backroads from '../assets/partners/backroads.png';
+import bright from '../assets/partners/brightpensioen.png';
+import enlit from '../assets/partners/enlit.png';
+import lidl from '../assets/partners/lidl.png';
+import munt from '../assets/partners/munt-hypotheken.png';
+import planted from '../assets/partners/planted.png';
+import tbi from '../assets/partners/tbi-klimaattrein.png';
+
+const logos = [
+  { name: 'Antea Group', src: antea },
+  { name: 'Backroads', src: backroads },
+  { name: 'BrightPensioen', src: bright },
+  { name: 'Enlit', src: enlit },
+  { name: 'Lidl', src: lidl },
+  { name: 'MUNT Hypotheken', src: munt },
+  { name: 'Planted', src: planted },
+  { name: 'TBI Klimaattrein', src: tbi },
+];
+---
+<ul class="partner-logos">
+  {logos.map((l) => <li><Image src={l.src} alt={l.name} width={Math.min(400, l.src.width)} format="webp" /></li>)}
+</ul>

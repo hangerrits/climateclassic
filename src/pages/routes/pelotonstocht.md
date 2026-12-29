@@ -18,6 +18,6 @@ Halverwege stoppen we een half uur op een grote locatie. Er is eten en drinken, 
 - 1 stop van 30 minuten met kort programma
 - Je hoeft niet zelf te navigeren
 - Helm verplicht, racefiets aanbevolen
-- **Ticket:** € 40 (exclusief shirt)
+- **Ticket:** € 35 (exclusief shirt), of zelfs € 27,50 tot 14 februari
 
 <div class="buttons"><a class="red" href="/inschrijven/">Inschrijven</a><a href="/routes/">Alle routes</a></div>

@@ -25,4 +25,4 @@ Bomen halen CO₂ uit de lucht en slaan het op. Ze geven schaduw en verkoeling o
 
 Na je inschrijving ontvang je van ons een link naar jouw persoonlijke donatiepagina op Supporta. Deze deel je met vrienden, collega's en bekenden. Je kunt ook donaties werven voor je team en je organisatie. Zo maken we fondsenwerven zo makkelijk mogelijk.
 
-<div class="buttons"><a href="/toolkit/">Ga naar de toolkit</a><a class="todo" href="#">Ga naar donatieplatform [link Supporta toevoegen]</a></div>
+<div class="buttons"><a href="/toolkit/">Ga naar de toolkit</a></div>
