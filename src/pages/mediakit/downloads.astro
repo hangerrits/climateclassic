@@ -16,6 +16,7 @@ const logos = [
   { name: 'Rond logo blauw', bg: '#fff', preview: `${L}-rond-blauw.svg`, files: [['SVG', `${L}-rond-blauw.svg`]] },
 ];
 const zip = '/downloads/logos/logos-cycling4climate.zip';
+const posterA3 = '/downloads/poster/climate-classic-poster-2027-a3';
 const poster = '/img/climate-classic-poster-2027.png';
 ---
 <Site lang="nl" title="Downloads mediakit | Climate Classic 18 juni 2027" description="Download logo's, foto's en de poster van de Climate Classic 2027.">
@@ -44,6 +45,11 @@ const poster = '/img/climate-classic-poster-2027.png';
 
     <h2 id="poster">Poster en social media</h2>
     <ul class="dl-grid">
+      <li>
+        <a href={`${posterA3}.pdf`} download><img src={`${posterA3}.jpg`} alt="Poster van de Climate Classic 2027" width="1000" height="1415" loading="lazy" /></a>
+        <strong>Poster 2027 (A3)</strong>
+        <span><a href={`${posterA3}.pdf`} download>PDF ({size(`${posterA3}.pdf`)})</a></span>
+      </li>
       <li>
         <a href={poster} download><img src={poster} alt="Poster van de Climate Classic 2027 met de routekaart" loading="lazy" /></a>
         <strong>Poster 2027 met routekaart (vierkant)</strong>

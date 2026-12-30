@@ -10,15 +10,11 @@ Wil je mensen in jouw omgeving overhalen mee te fietsen met de Climate Classic o
 
 ## Posters
 
-Print onderstaande poster (op gerecycled papier) en hang deze op in je bedrijfskantine, lift, portiek of favoriete koffietentje!
+Print onderstaande poster op A3 of A4 (op gerecycled papier) en hang deze op in je bedrijfskantine, lift, portiek of favoriete koffietentje!
 
-<a class="poster" href="/img/climate-classic-poster-2027.png" target="_blank" rel="noopener">
+<a class="poster" href="/downloads/poster/climate-classic-poster-2027-a3.pdf" target="_blank" rel="noopener"><img src="/downloads/poster/climate-classic-poster-2027-a3.jpg" alt="Poster van de Climate Classic op vrijdag 18 juni 2027, met de afstanden 40, 100, 125 en 250 km" width="1000" height="1415" loading="lazy" /></a>
 
-![Poster van de Climate Classic 2027: kaart van Nederland met de routes van 40, 100, 125 en 250 km](../assets/routekaart-2027.png)
-
-</a>
-
-<div class="buttons"><a href="/img/climate-classic-poster-2027.png" target="_blank" rel="noopener">Download poster 2027</a></div>
+<div class="buttons"><a href="/downloads/poster/climate-classic-poster-2027-a3.pdf" target="_blank" rel="noopener">Download poster (pdf)</a><a href="/img/climate-classic-poster-2027.png" target="_blank" rel="noopener">Download poster met routekaart</a></div>
 
 ## Tekst voor in je nieuwsbrief
 
