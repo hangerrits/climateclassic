@@ -13,6 +13,7 @@ Astro 5 static site, Dutch (`/`) and English (`/en/`), event date 18 June 2027.
 - Yellow `<mark>` text on the pages = still to fill in or check; yellow buttons (`class="todo"`) still need their link
 - `drafts/deelnemersinformatie-juni-2027.md`: participant-info texts to publish in June
 - Atleta registration: event link in `src/pages/inschrijven.md`, widget script in `src/layouts/Base.astro`
+- `src/middleware.ts`: makes all external links open in a new tab
 - `src/config.ts`: dates and links (items marked TODO)
 - `src/layouts/Site.astro`: header and footer; `src/layouts/Page.astro`: text-page layout; `src/styles/global.css`: house style
 - `drafts/faq-donaties.md`: FAQ block on donations, to restore once the 2027 Supporta page is known
@@ -22,7 +23,7 @@ Render static site via `render.yaml` (build `npm ci && npm run build`, publish `
 
 ## Still to do
 - Charity (Trees for All) and prices are not final yet
-- Resolve all yellow `<mark>` items and `todo` buttons (search for `<mark>` and `class="todo"`)
+- Fill in the open items in `drafts/open-punten.md`
 - Supporta donation link and newsletter action in `src/config.ts`
 - Partner logos: split into communication and organisation partners, add missing ones (`src/components/PartnerLogos.astro`)
 - GPX files for 2027; replace `src/assets/routekaart-2027.png` and `public/img/climate-classic-poster-2027.png` (a screenshot) with the original artwork

@@ -14,7 +14,7 @@ Halverwege stoppen we een half uur op een grote locatie. Er is eten en drinken, 
 
 - **Start:** 9:30 – 9:45 uur, KNMI De Bilt
 - **Afstand:** 100 km, finish rond 13:30 – 13:45 uur
-- **Tempo:** gemiddeld fietsen we 28 km/u. Voor de niet geoefende fietser lijkt dit veel, maar in een peloton gaat het veel soepeler!
+- **Tempo:** gemiddeld fietsen we 27 km/u. Voor de niet geoefende fietser lijkt dit veel, maar in een peloton gaat het veel soepeler!
 - 1 stop van 30 minuten met kort programma
 - Je hoeft niet zelf te navigeren
 - Helm verplicht, racefiets aanbevolen

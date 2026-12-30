@@ -50,7 +50,7 @@ Central Events verzorgt de registratie van alle deelnemers en maakt hierbij gebr
 
 ### Supporta
 
-Donaties voor de fondsenwerving van de Climate Classic lopen via Supporta. Zij ontvangen de naam, het e-mailadres en de team- en organisatienaam van deelnemers, waarmee de fundraiserpagina's worden aangemaakt en gedeeld met de deelnemers. <mark>[Vervangt Stichting Doneer Effectief: checken met Supporta.]</mark>
+Donaties voor de fondsenwerving van de Climate Classic lopen via Supporta. Zij ontvangen de naam, het e-mailadres en de team- en organisatienaam van deelnemers, waarmee de fundraiserpagina's worden aangemaakt en gedeeld met de deelnemers.
 
 ### Mailchimp
 
@@ -73,8 +73,6 @@ Cookies van Google, als deel van de Analytics-dienst. Hieruit worden rapportages
 ### Functionele cookies
 
 Noodzakelijk voor de technische werking van de website en gebruiksgemak. Deze cookies maken geen inbreuk op privacy waarvoor vooraf toestemming nodig is.
-
-<mark>[Bij de nieuwe site checken welke cookies er daadwerkelijk worden geplaatst.]</mark>
 
 ## Persoonsgegevens inzien, corrigeren of verwijderen
 

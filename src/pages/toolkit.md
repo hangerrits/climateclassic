@@ -26,12 +26,6 @@ Via de knop hieronder vind je onze Google Drive-map met daarin enkele topfoto's 
 
 <div class="buttons"><a href="https://drive.google.com/drive/folders/1x45Ypc5EcstBKZofQyPD-oNBhN-Z1kYo?usp=sharing" rel="noopener">Download foto's</a><a href="https://drive.google.com/drive/folders/1x45Ypc5EcstBKZofQyPD-oNBhN-Z1kYo?usp=sharing" rel="noopener">Download infographic</a></div>
 
-## Promotievideo's
-
-Via de knop hieronder vind je onze promotievideo met daarin uitgelegd waarom we geld ophalen voor Trees for All. Je kunt deze gebruiken voor je nieuwsbrief, social media of website! Wil je ze voor overige promotionele doeleinden gebruiken? Stuur dan even een mailtje naar [info@cycling4climate.nl](mailto:info@cycling4climate.nl).
-
-<div class="buttons"><a class="todo" href="#">Promovideo lang [nieuwe video 2027]</a><a class="todo" href="#">Promovideo kort [nieuwe video 2027]</a></div>
-
 ## Social media content
 
 Hier vind je visuals, een korte promovideo van 15 seconden en teksten om te delen op social media. Klik op de knop hieronder om ze te downloaden.

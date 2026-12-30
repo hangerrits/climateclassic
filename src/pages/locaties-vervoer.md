@@ -6,7 +6,7 @@ description: Adressen van de start- en finishlocaties van de Climate Classic 202
 
 ## Adresgegevens
 
-- **Groningen (start):** Grote Markt, Groningen
+- **Groningen (start):** Groningen, locatie volgt
 - **Breda (start):** Waterschap Brabantse Delta, Bouvignelaan 5, Breda
 - **De Bilt (start en finish):** KNMI, Utrechtseweg 297, De Bilt
 - **Verzorgingsposten:** volgt
@@ -27,10 +27,10 @@ Vanuit Breda is er geen bagagevervoer.
 
 Kom als het kan met de fiets. Kom je met de auto? Rijd samen!
 
-**De Bilt:** bij het KNMI is geen parkeerplek beschikbaar. Parkeer bij P+R Utrecht Science Park, kruising Universiteitsweg, afrit 28 (2 km van de start). Let op: inrijhoogte 2,10 m. Een dagkaart kost € 15.
+**De Bilt:** bij het KNMI is geen parkeerplek beschikbaar. Parkeer bij P+R Utrecht Science Park, kruising Universiteitsweg, afslag 2 van de A28 (2 km van de start). Let op: inrijhoogte 2,10 m. Een dagkaart kost € 15.
 
 **Breda:** parkeren bij het waterschap is niet mogelijk. Je kunt parkeren bij parkeerplaats Mastbos bij Hotel Mastbosch (1 km van de start), op de parkeerplaats van de ijsbaan naast het waterschap (Bouvignelaan 3, beperkt aantal plaatsen) of bij het sportcomplex aan de Reeptiend (2 km van de start).
 
 ## Overnachten in Groningen op 17 juni
 
-Start je om 6:00 uur op de Grote Markt? Maak er een avondje Groningen van. Er gaat immers niets boven Groningen! De stad heeft een ruim aanbod aan hotels, en ook camping Stadspark ligt op fietsafstand.
+Start je om 6:00 uur in Groningen? Maak er een avondje Groningen van. Er gaat immers niets boven Groningen! De stad heeft een ruim aanbod aan hotels, en ook camping Stadspark ligt op fietsafstand.

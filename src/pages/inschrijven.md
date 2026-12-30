@@ -15,6 +15,8 @@ Ben je student? Dan krijg je 50% korting op je ticket (niet op kleding of extra'
 
 ## Tickets
 
+Als individuele deelnemer krijg je bij de finish een drankje.
+
 <div class="tickets">
 
 <article class="ticket">
@@ -23,7 +25,7 @@ Ben je student? Dan krijg je 50% korting op je ticket (niet op kleding of extra'
 
 <p class="price">Ticket €&nbsp;35 (early bird tot 14 februari: €&nbsp;27,50)</p>
 
-- Start 6:00 uur op de Grote Markt, met koffie en banaan
+- Start 6:00 uur in Groningen (locatie volgt), met koffie en banaan
 - 3 verzorgingsposten onderweg
 - Bagagevervoer naar De Bilt
 - Feestelijke finish in De Bilt
@@ -118,8 +120,10 @@ Ben je student? Dan krijg je 50% korting op je ticket (niet op kleding of extra'
 
 ## Extra's bij te boeken
 
+Als je een ticket koopt voor de Climate Classic, krijg je korting op het Climate Stripes shirt en de sokken.
+
 - Climate Stripes shirt: € 55 (neem vooral je oude shirts mee om te recyclen)
-- Climate Stripes sokken: € 12,50 (€ 7 korting t.o.v. de webshop)
+- Climate Stripes sokken: € 15
 - Huurshirt: € 20 + € 35 borg
 - Pastasalade bij de finish: € 20
 
