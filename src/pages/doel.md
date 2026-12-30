@@ -17,10 +17,6 @@ Trees for All plant al sinds 1999 bomen en bossen, de helft in Nederland en de h
 
 Bomen halen CO₂ uit de lucht en slaan het op. Ze geven schaduw en verkoeling op hete dagen, houden water vast bij droogte en zware regenval, en bieden een thuis aan insecten, vogels en zoogdieren. Klimaatverandering, ontbossing en het verlies van natuur zijn wereldwijde problemen. Daarom werkt Trees for All zowel dichtbij als ver weg, met inheemse boomsoorten die bij de plek passen.
 
-## Dit doen we samen
-
-<mark>[Project(en) waar de opbrengst naartoe gaat, met een korte beschrijving en eventueel een filmpje. Plus een concreet doel, bijv.: "Samen planten we 25.000 bomen" of "Voor elke € x plant Trees for All een boom".]</mark>
-
 ## Jouw persoonlijke donatiepagina
 
 Na je inschrijving ontvang je van ons een link naar jouw persoonlijke donatiepagina op Supporta. Deze deel je met vrienden, collega's en bekenden. Je kunt ook donaties werven voor je team en je organisatie. Zo maken we fondsenwerven zo makkelijk mogelijk.

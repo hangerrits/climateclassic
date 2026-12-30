@@ -16,7 +16,7 @@ Natuurlijk kun je samen fietsen. In verband met eten, shirt en sokken moet je je
 
 ### Ik kan niet meer meedoen. Krijg ik mijn geld terug?
 
-Bij annulering tot 10 dagen voor het evenement (tot 8 juni 2027) betaal je als annuleringskosten het bedrag van de aangeschafte wielerkleding plus verzendkosten. Vind je een vervanger, dan zijn er geen annuleringskosten. Vanaf 8 juni 2027 bedragen de annuleringskosten 100%. Bijbestelde kleding sturen we je altijd per post toe. Je kunt je ticket ook zelf overdragen via je persoonlijke dashboard.
+Bij annulering tot 10 dagen voor het evenement (tot 8 juni 2027) betaal je als annuleringskosten het bedrag van de aangeschafte wielerkleding plus verzendkosten. Vind je een vervanger, dan zijn er geen annuleringskosten. Vanaf 8 juni 2027 bedragen de annuleringskosten 100%. Annuleer je, dan sturen we de kleding die je hebt besteld per post naar je toe. Je kunt je ticket ook zelf overdragen via je persoonlijke dashboard.
 
 ### Ik heb geen bevestiging van mijn inschrijving ontvangen, sta ik wel ingeschreven?
 
@@ -38,9 +38,9 @@ Kies tijdens de inschrijving voor dezelfde route en starttijd en dan komt het va
 
 Zoek in je mailbox naar een mail van classic@cycling4climate.nl. Kun je de mail niet vinden? Stuur dan een mailtje met je NAW-gegevens naar [classic@cycling4climate.nl](mailto:classic@cycling4climate.nl). Wij zoeken de tickets voor je op en sturen ze opnieuw naar het door jou opgegeven mailadres.
 
-### Is er een minimumleeftijd voor deelname?
+### Mogen kinderen meefietsen?
 
-Natuurlijk niet. Klimaatverandering is van ons allemaal, dus iedereen kan meefietsen. Kinderen (tot 18 jaar) fietsen altijd onder begeleiding van een volwassene (18+).
+Ja. Kinderen (tot 18 jaar) fietsen altijd onder begeleiding van een volwassene (18+).
 
 ### Ik wil graag een PO-nummer op mijn factuur, hoe kan ik dit regelen?
 
@@ -58,7 +58,7 @@ De kledingmaat kun je wijzigen via je persoonlijke dashboard, zolang de voorraad
 
 ### Wanneer krijg ik mijn shirt en sokken?
 
-De kleding ligt voor je klaar bij de startlocatie in Groningen, Breda of De Bilt. Eerder ophalen kan op dinsdag 15 juni tussen 8:00 en 19:00 uur aan de Strijkviertel 25 in Utrecht, en op donderdag 17 juni tussen 18:00 en 21:00 uur in Groningen <mark>[locatie]</mark>. Bedrijventeams die hun inschrijving uiterlijk maandag 31 mei compleet maken, ontvangen hun kleding twee weken voor de tocht. Je kunt ook voor anderen kleding ophalen op vertoon van hun ticket.
+De kleding ligt voor je klaar bij de startlocatie in Groningen, Breda of De Bilt. Eerder ophalen kan op een aantal afhaalmomenten; de data, tijden en locaties mailen we je voor de tocht. Bedrijventeams die hun inschrijving uiterlijk maandag 31 mei compleet maken, ontvangen hun kleding twee weken voor de tocht. Je kunt ook voor anderen kleding ophalen op vertoon van hun ticket.
 
 ### Waarom fietsen we in Climate Stripes-outfit?
 
@@ -76,7 +76,7 @@ Nieuw in 2027: een tocht van 100 km waarin je samen met honderden anderen in Ã©Ã
 
 ### Wat gebeurt er als het heel heet wordt?
 
-We hebben een hitteprotocol. Bij extreme hitte vervroegen we de start in Groningen, korten we de 250 km vanuit De Bilt en de pelotonstocht in, en bieden we eventueel een kortere route aan. Je hoort dat op tijd van ons. Meer info op de [routespagina](/routes/#hitteprotocol).
+Dan passen we de routes en starttijden aan. Je hoort dat uiterlijk 3 dagen van tevoren per mail en via de website.
 
 ### Welke voeding kan ik verwachten onderweg?
 
@@ -98,7 +98,7 @@ Iedereen finisht in De Bilt: KNMI, Utrechtseweg 297, De Bilt. Parkeren bij het K
 
 ### Hoe kom ik naar de start in Groningen?
 
-De start is om 6:00 uur op de Grote Markt. We raden je aan op donderdag met de trein naar Groningen te reizen en daar te overnachten. Je bagage brengen wij naar De Bilt. Na de finish ben je in 5 km bij Utrecht Centraal.
+De start is om 6:00 uur in Groningen; de precieze locatie volgt. We raden je aan op donderdag met de trein naar Groningen te reizen en daar te overnachten. Je bagage brengen wij naar De Bilt. Na de finish ben je in 5 km bij Utrecht Centraal.
 
 ### Hoe kom ik naar de start in Breda?
 

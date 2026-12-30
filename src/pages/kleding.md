@@ -6,7 +6,7 @@ description: Tijdens de Climate Classic fietsen we allemaal in het Climate Strip
 
 De Climate Stripes, waarin de gemiddelde temperatuur van de afgelopen 150 jaar is weergegeven, maken het in één klap duidelijk: de laatste 20 jaar waren de warmste ooit gemeten. Omdat we samen deze boodschap willen uitdragen, fietsen we tijdens de Climate Classic allemaal in het Climate Stripes shirt. Het shirt is gemaakt door onze duurzame kledingpartner Velor, van gerecyclede materialen. Het shirt is je bewijs van deelname (behalve op de 40 km); zonder shirt heb je geen toegang tot de verzorgingsposten.
 
-Nog geen Climate Stripes shirt? Koop het bij je inschrijving voor € 55, dat is € 20 goedkoper dan in de webshop. De sokken kosten € 12,50. Huren van het shirt kan ook: € 20, plus € 35 borg.
+Nog geen Climate Stripes shirt? Als je een ticket koopt voor de Climate Classic, krijg je korting op het shirt en de sokken: je betaalt dan € 55 voor het shirt en € 15 voor de sokken. Huren van het shirt kan ook: € 20, plus € 35 borg.
 
 ## Recycle your shirt
 
@@ -14,10 +14,7 @@ Hoeveel fietsshirts liggen er bij jou in de kast te verstoffen? Je Climate Strip
 
 ## Ophalen kleding
 
-Je kleding ligt voor je klaar bij de startlocatie in Groningen, Breda of De Bilt. Eerder ophalen kan op:
-
-- dinsdag 15 juni, 8:00 – 19:00 uur, Strijkviertel 25 in Utrecht;
-- donderdag 17 juni, 18:00 – 21:00 uur in Groningen, <mark>[locatie n.t.b.]</mark> (voor deelnemers die in Groningen starten).
+Je kleding ligt voor je klaar bij de startlocatie in Groningen, Breda of De Bilt. Eerder ophalen kan op een aantal afhaalmomenten; de data, tijden en locaties mailen we je voor de tocht.
 
 Je kunt ook kleding ophalen voor anderen, op vertoon van hun ticket.
 

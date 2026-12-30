@@ -10,7 +10,7 @@ Wil je mensen in jouw omgeving overhalen mee te fietsen met de Climate Classic o
 
 ## Posters
 
-Print onderstaande poster (op gerecycled papier) en hang deze op in je bedrijfskantine, lift, portiek of favoriete koffietentje! Klik op de downloadknop voor meer varianten en ook hogeresolutie-pdf's (voor print).
+Print onderstaande poster (op gerecycled papier) en hang deze op in je bedrijfskantine, lift, portiek of favoriete koffietentje!
 
 <a class="poster" href="/img/climate-classic-poster-2027.png" target="_blank" rel="noopener">
 
@@ -18,7 +18,7 @@ Print onderstaande poster (op gerecycled papier) en hang deze op in je bedrijfsk
 
 </a>
 
-<div class="buttons"><a href="/img/climate-classic-poster-2027.png" target="_blank" rel="noopener">Download poster 2027</a><a class="todo" href="https://drive.google.com/drive/folders/1U9QEUKocct4ys7KtNQAbIVcnEyE1jc44?usp=sharing" target="_blank" rel="noopener">Download posters [posters 2027]</a></div>
+<div class="buttons"><a href="/img/climate-classic-poster-2027.png" target="_blank" rel="noopener">Download poster 2027</a></div>
 
 ## Tekst voor in je nieuwsbrief
 
@@ -80,11 +80,11 @@ Via de knop hieronder vind je onze Google Drive-map met daarin enkele topfoto's 
 
 <div class="buttons"><a href="https://drive.google.com/drive/folders/1x45Ypc5EcstBKZofQyPD-oNBhN-Z1kYo?usp=sharing" target="_blank" rel="noopener">Download foto's</a><a href="https://drive.google.com/drive/folders/1x45Ypc5EcstBKZofQyPD-oNBhN-Z1kYo?usp=sharing" target="_blank" rel="noopener">Download infographic</a></div>
 
-## Promotievideo
+## Promotievideo's
 
-Via de knop hieronder vind je onze promotievideo met daarin uitgelegd waarom we geld ophalen voor Trees for All. Daarnaast nog twee (oudere) video's die laten zien waarom we doen wat we doen. Je kunt deze gebruiken voor je nieuwsbrief, social media of website! Wil je ze voor overige promotionele doeleinden gebruiken? Stuur dan even een mailtje naar [info@cycling4climate.nl](mailto:info@cycling4climate.nl).
+Via de knoppen hieronder vind je twee video's die laten zien waarom we doen wat we doen. Je kunt deze gebruiken voor je nieuwsbrief, social media of website! Wil je ze voor overige promotionele doeleinden gebruiken? Stuur dan even een mailtje naar [info@cycling4climate.nl](mailto:info@cycling4climate.nl).
 
-<div class="buttons"><a class="todo" href="#">Bekijk lange video [video Trees for All 2027]</a><a class="todo" href="#">Bekijk korte video [video Trees for All 2027]</a><a href="https://www.youtube.com/watch?v=nXeoZOwiMOg" target="_blank" rel="noopener">Bekijk mini-docu</a><a href="https://www.youtube.com/watch?v=hQrBnML22d0" target="_blank" rel="noopener">Bekijk voorbereidingsvideo</a></div>
+<div class="buttons"><a href="https://www.youtube.com/watch?v=nXeoZOwiMOg" target="_blank" rel="noopener">Bekijk mini-docu</a><a href="https://www.youtube.com/watch?v=hQrBnML22d0" target="_blank" rel="noopener">Bekijk voorbereidingsvideo</a></div>
 
 ## Social media content
 
