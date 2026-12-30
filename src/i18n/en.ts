@@ -142,6 +142,6 @@ export const en: Content = {
     contactTitle: 'CONTACT',
     newsletter: { title: 'NEWSLETTER', text: 'Sign up to be the first to hear about new events!', name: 'Name', email: 'Email address', send: 'Submit' },
     privacy: 'Privacy & cookie policy',
-    copyright: '© 2026 Donker Solutions',
+    copyright: '© Stichting Cycling 4 Climate',
   },
 };

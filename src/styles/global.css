@@ -101,7 +101,7 @@ h2 { font-size: clamp(30px, 4vw, 40px); line-height: 1.15; font-weight: 700; let
 .partners-note { display: inline-block; font-size: 14px; border: 1.5px dashed var(--brand); border-radius: 12px; padding: 20px 32px; }
 
 /* Footer */
-.site-footer { background: var(--brand-strong); color: #fff; padding-block: 72px 32px; }
+.site-footer { background: var(--brand); color: #fff; padding-block: 72px 32px; }
 .foot-grid { display: grid; gap: 40px; grid-template-columns: repeat(auto-fit, minmax(min(100%, 220px), 1fr)); font-size: 15px; line-height: 1.6; }
 .foot-grid .col { display: flex; flex-direction: column; gap: 10px; }
 .foot-grid h3 { font-size: 13px; letter-spacing: 2px; font-weight: 700; }
@@ -186,8 +186,6 @@ mark { background: #fff3a3; color: inherit; padding: 1px 4px; border-radius: 4px
 
 .prose img { border-radius: 16px; height: auto; }
 .prose .partner-logos img { border-radius: 0; }
-.prose .product-shot img { width: 100%; max-width: 420px; margin-inline: auto; border-radius: 0; }
-.prose .product-shot.small img { max-width: 280px; }
 
 /* Size charts */
 .size-chart { display: grid; gap: 24px; align-items: center; }
@@ -207,3 +205,15 @@ mark { background: #fff3a3; color: inherit; padding: 1px 4px; border-radius: 4px
 .prose .ticket .cta { margin-top: auto; padding-top: 20px; }
 .prose .ticket .cta a { display: block; text-align: center; font-weight: 700; padding: 12px 24px; border-radius: 999px; background: var(--accent); color: #fff; text-decoration: none; }
 .prose .ticket .cta a:hover { filter: brightness(1.1); }
+
+/* Clothing: small photo next to the text (above it on phones) */
+.product { display: grid; gap: 24px 40px; }
+.product > div > * { margin: 0; }
+.product > div > * + * { margin-top: 16px; }
+.product > div > h3 { margin-top: 24px; }
+.product > div > h3:first-child { margin-top: 0; }
+.prose .product-shot img { width: auto; max-width: 100%; max-height: 240px; margin-inline: auto; border-radius: 0; }
+@media (min-width: 720px) {
+  .product { grid-template-columns: 240px minmax(0, 1fr); align-items: start; }
+  .prose .product-shot img { max-height: 300px; }
+}
