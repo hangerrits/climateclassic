@@ -5,12 +5,6 @@ heading: 'Bedrijventeams: de sportieve uitdaging voor jou en je collega''s'
 description: Doe met je collega's mee aan de Climate Classic 2027. Een bedrijventeam bestaat uit minimaal 4 personen en ieder kiest zijn eigen afstand.
 ---
 
-<div class="notice">
-
-**De inschrijving opent maandag 4 januari.**
-
-</div>
-
 Samen met je collega's bijdragen aan een beter klimaat? Schrijf je in als bedrijventeam! Een team bestaat uit minimaal 4 personen. Jullie kiezen zelf welke afstand ieder fietst: van de 40 km inspiratieroute tot de 250 km vanuit Groningen, of samen in het peloton van 100 km. Wij regelen de rest.
 
 ## Wat krijgen jullie extra?

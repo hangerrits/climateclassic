@@ -46,7 +46,7 @@ Wij zullen persoonsgegevens alleen delen met derden als dit noodzakelijk is voor
 
 ### Central Events
 
-Central Events verzorgt de registratie van alle deelnemers en maakt hierbij gebruik van de platforms Atleta (ticketsysteem) en OneCommunity (mailprogramma).
+Central Events verzorgt de registratie van alle deelnemers en maakt hierbij gebruik van de platforms Atleta (ticketsysteem) en OneCommunity (mailprogramma). Atleta verwerkt de gegevens die je bij je inschrijving invult, zoals je naam, e-mailadres, geboortedatum en adres, om je ticket te kunnen leveren.
 
 ### Supporta
 
@@ -64,15 +64,23 @@ Gegevens worden niet verkocht of gedeeld met derden voor commerciële doeleinden
 
 ## Cookies
 
-Een cookie is een klein tekstbestand dat bij het eerste bezoek aan deze website wordt opgeslagen op een computer, tablet of smartphone. Afmelden voor deze cookies is mogelijk door de internetbrowser zo in te stellen dat deze geen cookies meer opslaat. Daarnaast kan ook alle informatie die eerder is opgeslagen via de instellingen van je browser verwijderd worden. Wij maken gebruik van de volgende cookies:
+Een cookie is een klein tekstbestand dat bij een bezoek aan een website kan worden opgeslagen op je computer, tablet of smartphone. Je kunt je browser zo instellen dat deze geen cookies opslaat. Cookies die al zijn opgeslagen, kun je via de instellingen van je browser verwijderen.
 
-### Analytische cookies
+### Onze eigen website
 
-Cookies van Google, als deel van de Analytics-dienst. Hieruit worden rapportages verkregen over de kwaliteit en effectiviteit van de website. Wij maken gebruik van Google Analytics op de wijze die door de Autoriteit Persoonsgegevens is voorgeschreven. Hierdoor is vooraf geen toestemming nodig voor het gebruik.
+Deze website plaatst zelf geen analytische of marketingcookies.
 
-### Functionele cookies
+### Atleta (inschrijven)
 
-Noodzakelijk voor de technische werking van de website en gebruiksgemak. Deze cookies maken geen inbreuk op privacy waarvoor vooraf toestemming nodig is.
+Voor de inschrijving gebruiken we het ticketsysteem Atleta. Het inschrijfvenster van Atleta is onderdeel van onze website en wordt op de achtergrond geladen als je een pagina opent. Atleta ontvangt daarbij technische gegevens, zoals je IP-adres en de pagina die je bezoekt. In je browser wordt tijdelijk bewaard op welke pagina je onze website binnenkwam. Dat wordt gewist als je het tabblad sluit.
+
+Atleta kan de volgende cookies plaatsen:
+
+- **Functionele cookies:** nodig om het inschrijven te laten werken, bijvoorbeeld om te onthouden dat je bent ingelogd.
+- **Analytische cookies:** voor geanonimiseerde statistieken over het gebruik van Atleta.
+- **Overige analytische cookies en marketingcookies:** alleen als je daar bij Atleta toestemming voor geeft.
+
+Meer informatie staat in de [privacyverklaring van Atleta](https://about.atleta.cc/en/privacy) (Engelstalig).
 
 ## Persoonsgegevens inzien, corrigeren of verwijderen
 
