@@ -28,11 +28,15 @@ Bedrijventeams die hun inschrijving uiterlijk maandag 31 mei compleet hebben, kr
 
 ## Climate Stripes fietsshirt
 
+<div class="product">
+
 <div class="product-shot">
 
 ![Voorkant van het Climate Stripes fietsshirt met klimaatstrepen van rood naar blauw, een donkerblauwe hals en het logo van Cycling 4 Climate](../assets/climate-stripes-shirt.png)
 
 </div>
+
+<div>
 
 Het Climate Stripes wielershirt wordt gemaakt door Velor, een Nederlands-Franse start-/scale-up met een duidelijke missie: de fietskledingindustrie verduurzamen. Die missie delen wij!
 
@@ -47,13 +51,21 @@ Het Climate Stripes wielershirt wordt gemaakt door Velor, een Nederlands-Franse 
 
 Bekijk de [maattabel](#maattabel-wielershirt) onderaan deze pagina.
 
+</div>
+
+</div>
+
 ## Climate Stripes fietssokken
 
-<div class="product-shot small">
+<div class="product">
+
+<div class="product-shot">
 
 ![Climate Stripes fietssok met klimaatstrepen op de schacht en een donkerblauwe voet met de tekst Cycling 4 Climate](../assets/climate-stripes-sokken.png)
 
 </div>
+
+<div>
 
 ### Maatvoering
 
@@ -63,6 +75,10 @@ Beschikbaar in de maten:
 - L: 39 – 42
 - XL: 43 – 45
 - XXL: 46 – 48
+
+</div>
+
+</div>
 
 ## C4C fietsbroek
 
