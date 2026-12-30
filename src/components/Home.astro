@@ -11,7 +11,9 @@ const t = lang === 'nl' ? nl : en;
 ---
 <Site lang={lang} title={t.meta.title} description={t.meta.description} hasEn>
   <section class="hero">
-    <img src="/img/hero.jpg" alt={t.heroAlt} width="2000" height="1333" fetchpriority="high" />
+    {['/img/hero-1.jpg', '/img/hero-2.jpg', '/img/hero.jpg'].map((src, i) => (
+      <img src={src} alt={t.heroAlts[i]} class:list={[{ on: i === 0 }]} width="2000" height="1333" fetchpriority={i === 0 ? 'high' : 'low'} aria-hidden={i === 0 ? undefined : 'true'} />
+    ))}
     <div class="wrap">
       <h1>Climate Classic</h1>
       <p class="date"><time datetime="2027-06-18">{t.heroDate}</time></p>
@@ -101,7 +103,7 @@ const t = lang === 'nl' ? nl : en;
 
   <section class="section bg-soft">
     <div class="wrap split">
-      <img class="rounded" style="max-width:420px;justify-self:center" src="/img/podcast.jpg" alt={t.pod.alt} width="700" height="700" loading="lazy" />
+      <img class="rounded" style="width:100%;max-width:340px;height:auto;justify-self:center" src="/img/podcast.jpg" alt={t.pod.alt} width="700" height="700" loading="lazy" />
       <div class="stack" style="align-items:flex-start">
         <h2>{t.pod.title}</h2>
         <p class="lead">{t.pod.text}</p>
@@ -150,3 +152,20 @@ const t = lang === 'nl' ? nl : en;
     </div>
   </section>
 </Site>
+
+<script>
+  // Homepagebeeld wisselt elke 10 seconden (niet als bezoeker beweging heeft uitgezet)
+  const slides = [...document.querySelectorAll<HTMLImageElement>('.hero > img')];
+  if (slides.length > 1 && !matchMedia('(prefers-reduced-motion: reduce)').matches) {
+    let current = 0;
+    setInterval(() => {
+      const next = (current + 1) % slides.length;
+      if (document.hidden || !slides[next].complete) return;
+      slides[current].classList.remove('on');
+      slides[current].setAttribute('aria-hidden', 'true');
+      slides[next].classList.add('on');
+      slides[next].removeAttribute('aria-hidden');
+      current = next;
+    }, 10000);
+  }
+</script>

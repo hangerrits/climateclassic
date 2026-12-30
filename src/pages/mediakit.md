@@ -76,9 +76,9 @@ Print onderstaande poster (op gerecycled papier) en hang deze op in je bedrijfsk
 
 ## Afbeeldingen
 
-Via de knop hieronder vind je onze Google Drive-map met daarin enkele topfoto's die je kunt gebruiken voor je nieuwsbrief, social media of website! Wil je ze voor overige promotionele doeleinden gebruiken? Stuur dan even een mailtje naar [info@cycling4climate.nl](mailto:info@cycling4climate.nl).
+Op onze fotopagina vind je topfoto's die je kunt gebruiken voor je nieuwsbrief, social media of website! Wil je ze voor overige promotionele doeleinden gebruiken? Stuur dan even een mailtje naar [info@cycling4climate.nl](mailto:info@cycling4climate.nl).
 
-<div class="buttons"><a href="https://drive.google.com/drive/folders/1x45Ypc5EcstBKZofQyPD-oNBhN-Z1kYo?usp=sharing" target="_blank" rel="noopener">Download foto's</a><a href="https://drive.google.com/drive/folders/1x45Ypc5EcstBKZofQyPD-oNBhN-Z1kYo?usp=sharing" target="_blank" rel="noopener">Download infographic</a></div>
+<div class="buttons"><a href="/mediakit/fotos/">Download foto's</a></div>
 
 ## Promotievideo's
 
@@ -88,9 +88,9 @@ Via de knoppen hieronder vind je twee video's die laten zien waarom we doen wat 
 
 ## Social media content
 
-Hier vind je visuals, een korte promovideo van 15 seconden en teksten om te delen op social media. Klik op de knop hieronder om ze te downloaden.
+Hier vind je teksten om te delen op social media. Een beeld voor bij je bericht vind je op de downloadpagina.
 
-<div class="buttons"><a href="https://drive.google.com/drive/folders/1Bkeuy3N9-Zyr_aHOSVUetS6Js6o7bGVX?usp=sharing" target="_blank" rel="noopener">Download afbeeldingen</a><a href="https://drive.google.com/drive/folders/19lmNPYFac_OEMMhwI0wtWa_sL86-M4qC?usp=drive_link" target="_blank" rel="noopener">Download promovideo</a></div>
+<div class="buttons"><a href="/mediakit/downloads/#poster">Download beeld</a></div>
 
 ### Versie 1: Doe mee
 
@@ -111,4 +111,4 @@ Hier vind je visuals, een korte promovideo van 15 seconden en teksten om te dele
 
 ## Logo's
 
-<div class="buttons"><a href="https://drive.google.com/drive/folders/1_4QfEy0SLqRijEYvK9rgvlIv8RQLF5WJ?usp=sharing" target="_blank" rel="noopener">Download logo's</a></div>
+<div class="buttons"><a href="/mediakit/downloads/#logos">Download logo's</a></div>

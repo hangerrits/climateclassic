@@ -1,0 +1,54 @@
+---
+// Download page for media material. Files live in public/downloads/; photos have their own page: fotos.astro.
+import fs from 'node:fs';
+import Site from '../../layouts/Site.astro';
+
+const size = (path: string) => {
+  const b = fs.statSync(`./public${path}`).size;
+  return b > 1e6 ? `${(b / 1e6).toFixed(1).replace('.', ',')} MB` : `${Math.round(b / 1e3)} kB`;
+};
+const L = '/downloads/logos/logo-cycling4climate';
+const logos = [
+  { name: 'Logo blauw', bg: '#fff', preview: `${L}-blauw.png`, files: [['PNG', `${L}-blauw.png`], ['EPS (drukwerk)', `${L}-blauw.eps`]] },
+  { name: 'Logo wit', bg: '#2171b5', preview: `${L}-wit.png`, files: [['PNG', `${L}-wit.png`], ['EPS (drukwerk)', `${L}-wit.eps`]] },
+  { name: 'Logo zwart', bg: '#fff', preview: `${L}-wit.png`, black: true, files: [['EPS (drukwerk)', `${L}-zwart.eps`]] },
+  { name: 'Rond logo wit', bg: '#2171b5', preview: `${L}-rond-wit.svg`, files: [['SVG', `${L}-rond-wit.svg`]] },
+  { name: 'Rond logo blauw', bg: '#fff', preview: `${L}-rond-blauw.svg`, files: [['SVG', `${L}-rond-blauw.svg`]] },
+];
+const zip = '/downloads/logos/logos-cycling4climate.zip';
+const poster = '/img/climate-classic-poster-2027.png';
+---
+<Site lang="nl" title="Downloads mediakit | Climate Classic 18 juni 2027" description="Download logo's, foto's en de poster van de Climate Classic 2027.">
+  <section class="stripes-section page-head">
+    <div class="wrap"><p class="kicker">MEDIAKIT</p><h1>Downloads</h1></div>
+  </section>
+  <article class="wrap prose downloads">
+    <p>Hier download je logo's, foto's en de poster van de Climate Classic. Je mag ze gebruiken voor je nieuwsbrief, social media of website. Wil je ze voor andere promotionele doeleinden gebruiken? Mail dan even naar <a href="mailto:info@cycling4climate.nl">info@cycling4climate.nl</a>.</p>
+    <p>Teksten om te delen vind je in de <a href="/mediakit/">mediakit</a>.</p>
+
+    <h2 id="logos">Logo's</h2>
+    <div class="buttons"><a href={zip} download>Download alle logo's (zip, {size(zip)})</a></div>
+    <ul class="dl-grid">
+      {logos.map((l) => (
+        <li>
+          <div class="dl-logo" style={`background:${l.bg}`}><img src={l.preview} alt={l.name} loading="lazy" style={l.black ? 'filter:brightness(0)' : undefined} /></div>
+          <strong>{l.name}</strong>
+          <span>{l.files.map(([t, f]) => <a href={f} download>{t} ({size(f)})</a>)}</span>
+        </li>
+      ))}
+    </ul>
+
+    <h2 id="fotos">Foto's</h2>
+    <p>Alle foto's staan op een eigen pagina, los te downloaden of in één keer.</p>
+    <div class="buttons"><a href="/mediakit/fotos/">Naar de foto's</a></div>
+
+    <h2 id="poster">Poster en social media</h2>
+    <ul class="dl-grid">
+      <li>
+        <a href={poster} download><img src={poster} alt="Poster van de Climate Classic 2027 met de routekaart" loading="lazy" /></a>
+        <strong>Poster 2027 met routekaart (vierkant)</strong>
+        <span><a href={poster} download>PNG ({size(poster)})</a></span>
+      </li>
+    </ul>
+  </article>
+</Site>

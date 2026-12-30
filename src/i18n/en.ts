@@ -49,7 +49,11 @@ export const en: Content = {
   heroDate: 'Friday 18 June 2027',
   heroText:
     'Ride together with thousands of others along the ‘future’ coastline of the Netherlands: the coastline that appears if sea levels keep rising because of global warming.',
-  heroAlt: 'Cyclists on the dyke during the Climate Classic, with the climate stripes across the horizon',
+  heroAlts: [
+    'Cyclists seen from behind on a country road at sunrise, with the climate stripes across the tarmac',
+    'Cyclists riding past a grassy bank, with the climate stripes across the horizon',
+    'Group of cyclists on a cycle path, trailing the climate stripes behind them',
+  ],
   together: {
     title: 'Together we ride for more climate action',
     text: 'Last century sea levels already rose by 20 centimetres. This century they could rise by up to another 2.5 metres*. We must prevent that at all costs. You contribute by riding along, making a Climate Pledge and getting sponsored for Trees for All.',
@@ -96,12 +100,12 @@ export const en: Content = {
     more: 'Read more',
     examples: 'EXAMPLES OF CLIMATE PLEDGES',
     items: [
-      { text: 'Before autumn I will add insulation to my cavity walls. I will ask for 4 quotes in April 2026.', who: 'Thirza' },
-      { text: 'In March 2026 I will join a political party and work to make its local programme greener.', who: 'Remco' },
-      { text: 'In 2026 I will hold 5 climate conversations every quarter with friends, colleagues or acquaintances.', who: 'Joost' },
+      { text: 'Before autumn I will add insulation to my cavity walls. I will ask for 4 quotes in April 2027.', who: 'Thirza' },
+      { text: 'In March 2027 I will join a political party and work to make its local programme greener.', who: 'Remco' },
+      { text: 'In 2027 I will hold 5 climate conversations every quarter with friends, colleagues or acquaintances.', who: 'Joost' },
       { text: 'I will look into the sustainability performance of my pension fund and share my findings with my colleagues.', who: 'Monique' },
-      { text: 'In 2026 I will eat and drink fully plant-based on all weekdays.', who: 'Joyce' },
-      { text: 'In 2026 I will cycle to work every Tuesday and Thursday.', who: 'Herman' },
+      { text: 'In 2027 I will eat and drink fully plant-based on all weekdays.', who: 'Joyce' },
+      { text: 'In 2027 I will cycle to work every Tuesday and Thursday.', who: 'Herman' },
     ],
   },
   pod: {

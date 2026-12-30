@@ -9,3 +9,4 @@
   (Drive-map vorige editie: https://drive.google.com/drive/folders/1U9QEUKocct4ys7KtNQAbIVcnEyE1jc44)
 - Privacy: tekst over Supporta en cookies laten controleren
 - Reglement: artikel over extreme hitte was een voorstel, laten goedkeuren
+- Downloadpagina: nieuwe social visuals, promovideo en infographic voor 2027 (die uit de Drive noemen nog 2025/2026 en Solidaridad)

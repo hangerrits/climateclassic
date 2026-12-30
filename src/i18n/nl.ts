@@ -47,7 +47,11 @@ export const nl = {
   heroDate: 'Vrijdag 18 juni 2027',
   heroText:
     'Fiets samen met duizenden anderen langs de ‘toekomstige’ kustlijn van Nederland. De kustlijn die ontstaat als de zeespiegel verder stijgt door klimaatopwarming.',
-  heroAlt: 'Fietsers op de dijk tijdens de Climate Classic, met de klimaatstrepen over de horizon',
+  heroAlts: [
+    'Wielrenners van achteren op een landweg bij zonsopkomst, met de klimaatstrepen over het asfalt',
+    'Fietsers in het gras langs een dijk, met de klimaatstrepen over de horizon',
+    'Groep wielrenners op een fietspad, met de klimaatstrepen achter zich aan',
+  ],
   together: {
     title: 'Samen fietsen we voor meer klimaatactie',
     text: 'De vorige eeuw steeg de zeespiegel al met 20 centimeter. Deze eeuw dreigt daar nog eens tot 2,5 meter bij te komen*. Dat moeten we koste wat kost voorkomen. Jij draagt bij door mee te fietsen, een Klimaatbelofte te doen en je te laten sponsoren voor Trees for All.',
@@ -92,15 +96,14 @@ export const nl = {
     title: 'Verandering begint bij jezelf, doe een Klimaatbelofte!',
     text: 'Vorig jaar kon je kiezen uit heel veel beloftes. Dit jaar houden we het eenvoudig: zes thema’s, elk met één stevige belofte. Voedsel, wonen, mobiliteit, geld & verzekeringen, vakantie en het opruimen van je historische uitstoot. Welke belofte doe jij?',
     more: 'Lees meer',
-    // Voorbeelden uit 2026; vervangen door beloftes van 2027 zodra die binnenkomen
     examples: 'VOORBEELDEN VAN KLIMAATBELOFTES',
     items: [
-      { text: 'Voor de herfst ga ik de spouwmuren van mijn huis na-isoleren. Hiervoor vraag ik in april 2026 4 offertes aan.', who: 'Thirza' },
-      { text: 'Ik word in maart 2026 lid van een politieke partij en zet me in om hun lokale programma te vergroenen.', who: 'Remco' },
-      { text: 'Ik ga in 2026 elk kwartaal 5 klimaatgesprekken voeren met vrienden, collega’s of kennissen.', who: 'Joost' },
+      { text: 'Voor de herfst ga ik de spouwmuren van mijn huis na-isoleren. Hiervoor vraag ik in april 2027 4 offertes aan.', who: 'Thirza' },
+      { text: 'Ik word in maart 2027 lid van een politieke partij en zet me in om hun lokale programma te vergroenen.', who: 'Remco' },
+      { text: 'Ik ga in 2027 elk kwartaal 5 klimaatgesprekken voeren met vrienden, collega’s of kennissen.', who: 'Joost' },
       { text: 'Ik onderzoek de duurzaamheidsprestaties van mijn pensioenfonds en deel mijn bevindingen met mijn collega’s.', who: 'Monique' },
-      { text: 'Ik eet en drink in 2026 alle weekdagen volledig plantaardig.', who: 'Joyce' },
-      { text: 'In 2026 ga ik elke dinsdag en donderdag op de fiets naar mijn werk.', who: 'Herman' },
+      { text: 'Ik eet en drink in 2027 alle weekdagen volledig plantaardig.', who: 'Joyce' },
+      { text: 'In 2027 ga ik elke dinsdag en donderdag op de fiets naar mijn werk.', who: 'Herman' },
     ],
   },
   pod: {
