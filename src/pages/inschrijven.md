@@ -135,4 +135,4 @@ Op onze website uitgelicht, alle kosten op één factuur, pastasalade en drankje
 
 ## Klimaatmarathon
 
-Meer zin om te lopen of te wandelen? Dat kan! Running 4 Climate organiseert op 18 juni 2027 de Klimaatmarathon, een run-bike-run, en wandeltochten van 5, 10 en 21 km. Je start bij de Triodos Bank in Driebergen. [www.klimaatmarathon.nl](https://www.klimaatmarathon.nl)
+Meer zin om te lopen of te wandelen? Dat kan! Running 4 Climate organiseert op 18 juni 2027 de Klimaatmarathon: een run-bike-run voor teams (21, 30 of 42 km), een social run (5 of 10 km) en wandeltochten van 10, 15 en 20 km. Je start bij de Triodos Bank in Driebergen. [www.klimaatmarathon.nl](https://www.klimaatmarathon.nl)

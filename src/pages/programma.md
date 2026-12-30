@@ -70,4 +70,4 @@ Omdat de tochten dit jaar minder verzorgingsposten hebben, raden we je aan zelf 
 
 ## Klimaatmarathon en wandeltochten van Running 4 Climate
 
-Op dezelfde dag organiseert Running 4 Climate de Klimaatmarathon (run-bike-run) en wandeltochten van 5, 10 en 21 km, vanuit de Triodos Bank in Driebergen. De run-bike-run komt ook langs het KNMI in De Bilt, dus moedig de lopers aan als ze voorbij komen!
+Op dezelfde dag organiseert Running 4 Climate de Klimaatmarathon: een run-bike-run voor teams (21, 30 of 42 km), een social run (5 of 10 km) en wandeltochten van 10, 15 en 20 km, vanuit de Triodos Bank in Driebergen. De run-bike-run komt ook langs het KNMI in De Bilt, dus moedig de lopers aan als ze voorbij komen!
