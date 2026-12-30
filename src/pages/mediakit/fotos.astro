@@ -1,0 +1,45 @@
+---
+// Photo download page. Photos live in public/downloads/fotos/, previews (720 px) in fotos/klein/.
+import fs from 'node:fs';
+import Site from '../../layouts/Site.astro';
+import { LINKS } from '../../config';
+
+const size = (path: string) => {
+  const b = fs.statSync(`./public${path}`).size;
+  return b > 1e6 ? `${(b / 1e6).toFixed(1).replace('.', ',')} MB` : `${Math.round(b / 1e3)} kB`;
+};
+const fotos = [
+  ['climate-classic-startboog', 'Juichende fietsers onder de startboog'],
+  ['climate-classic-start', 'Drukte bij de start'],
+  ['climate-classic-brug', 'Fietsers op een rode brug'],
+  ['climate-classic-molen', 'Fietsers bij een molen'],
+  ['climate-classic-fietspad', 'Fietspad langs het bos'],
+  ['climate-classic-fietspad-bos', 'Groep fietsers op een fietspad'],
+  ['climate-classic-stripes-1', 'Klimaatstrepen 1'],
+  ['climate-classic-stripes-1-slogan', 'Klimaatstrepen 1, met slogan'],
+  ['climate-classic-stripes-2', 'Klimaatstrepen 2'],
+  ['climate-classic-stripes-2-slogan', 'Klimaatstrepen 2, met slogan'],
+  ['klimaatmarathon', 'Klimaatmarathon'],
+];
+const zip = '/downloads/fotos/fotos-climate-classic.zip';
+---
+<Site lang="nl" title="Foto's downloaden | Climate Classic 18 juni 2027" description="Download foto's van de Climate Classic voor je nieuwsbrief, social media of website.">
+  <section class="stripes-section page-head">
+    <div class="wrap"><p class="kicker">MEDIAKIT</p><h1>Foto's downloaden</h1></div>
+  </section>
+  <article class="wrap prose downloads">
+    <p>Deze foto's mag je gebruiken voor je nieuwsbrief, social media of website. Wil je ze voor andere promotionele doeleinden gebruiken? Mail dan even naar <a href="mailto:info@cycling4climate.nl">info@cycling4climate.nl</a>.</p>
+    <p>Klik op een foto om hem te downloaden, of download ze allemaal in één keer.</p>
+    <div class="buttons"><a href={zip} download>Download alle foto's (zip, {size(zip)})</a></div>
+    <ul class="dl-grid">
+      {fotos.map(([f, name]) => (
+        <li>
+          <a href={`/downloads/fotos/${f}.jpg`} download><img src={`/downloads/fotos/klein/${f}.jpg`} alt={name} width="720" height="480" loading="lazy" /></a>
+          <strong>{name}</strong>
+          <span><a href={`/downloads/fotos/${f}.jpg`} download>JPG ({size(`/downloads/fotos/${f}.jpg`)})</a></span>
+        </li>
+      ))}
+    </ul>
+    <p>Sfeerfoto's van de vorige editie bekijken? Ga naar de <a href={LINKS.impression}>impressie van 2026</a>. Logo's en de poster vind je bij de <a href="/mediakit/downloads/">downloads</a>.</p>
+  </article>
+</Site>

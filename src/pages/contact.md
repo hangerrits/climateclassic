@@ -26,4 +26,4 @@ Bank: NL62 TRIO 0379 6815 60 t.n.v. Stichting Cycling 4 Climate<br>
 KVK: 74148966<br>
 RSIN: 859789147
 
-<div class="buttons"><a href="https://docs.google.com/forms/d/e/1FAIpQLSdKtJgeVnogqKLiSbBBWtMsxqzsGgVDVnVjsMWLQpfWd7YrxQ/viewform" rel="noopener">Aanmelden als vrijwilliger</a></div>
+<div class="buttons"><a href="https://docs.google.com/forms/d/e/1FAIpQLSfKqkyfAzveFoLfIZywsSlauv9JqFZVwU8xQfuY3PXsNY_2bg/viewform" rel="noopener">Aanmelden als vrijwilliger</a></div>

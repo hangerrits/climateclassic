@@ -22,14 +22,14 @@ Op deze pagina vind je hulpmiddelen om jouw donatiecampagne voor Trees for All s
 
 ## Afbeeldingen
 
-Via de knop hieronder vind je onze Google Drive-map met daarin enkele topfoto's die je kunt gebruiken voor je nieuwsbrief, social media of website! Wil je ze voor overige promotionele doeleinden gebruiken? Stuur dan even een mailtje naar [info@cycling4climate.nl](mailto:info@cycling4climate.nl).
+Op onze fotopagina vind je topfoto's die je kunt gebruiken voor je nieuwsbrief, social media of website! Wil je ze voor overige promotionele doeleinden gebruiken? Stuur dan even een mailtje naar [info@cycling4climate.nl](mailto:info@cycling4climate.nl).
 
-<div class="buttons"><a href="https://drive.google.com/drive/folders/1x45Ypc5EcstBKZofQyPD-oNBhN-Z1kYo?usp=sharing" rel="noopener">Download foto's</a><a href="https://drive.google.com/drive/folders/1x45Ypc5EcstBKZofQyPD-oNBhN-Z1kYo?usp=sharing" rel="noopener">Download infographic</a></div>
+<div class="buttons"><a href="/mediakit/fotos/">Download foto's</a></div>
 
 ## Social media content
 
-Hier vind je visuals, een korte promovideo van 15 seconden en teksten om te delen op social media. Klik op de knop hieronder om ze te downloaden.
+Teksten om te delen op social media vind je in de [mediakit](/mediakit/#social-media-content), een beeld voor bij je bericht op de downloadpagina.
 
-<div class="buttons"><a href="https://drive.google.com/drive/folders/1Bkeuy3N9-Zyr_aHOSVUetS6Js6o7bGVX?usp=sharing" rel="noopener">Bekijk social media content</a></div>
+<div class="buttons"><a href="/mediakit/downloads/#poster">Download beeld</a></div>
 
 Vragen over deze toolkit of tips? Deel ze via [info@cycling4climate.nl](mailto:info@cycling4climate.nl).
